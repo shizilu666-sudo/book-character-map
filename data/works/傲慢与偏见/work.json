@@ -1,0 +1,869 @@
+{
+  "id": "傲慢与偏见",
+  "title": "傲慢与偏见",
+  "summary": "小说以19世纪初英国乡村为背景，讲述了班纳特家五个女儿的爱情与婚姻故事，重点描绘了伊丽莎白·班纳特与达西先生从误解到相爱的过程，同时展现了当时社会对婚姻、财富和阶级的态度。",
+  "characters": [
+    {
+      "id": "elizabeth_bennet",
+      "canonicalName": "伊丽莎白·班纳特",
+      "role": "女主角",
+      "description": "聪明、有主见、善于观察，班纳特家二女儿，最终与达西结婚。",
+      "faction": "班纳特家族",
+      "importance": 10,
+      "coreEvents": [
+        "拒绝柯林斯求婚",
+        "与达西解除误会并结婚"
+      ]
+    },
+    {
+      "id": "fitzwilliam_darcy",
+      "canonicalName": "菲茨威廉·达西",
+      "role": "男主角",
+      "description": "富有、高傲的贵族，彭伯利庄园主人，最终与伊丽莎白结婚。",
+      "faction": "达西家族",
+      "importance": 10,
+      "coreEvents": [
+        "在舞会上傲慢无礼",
+        "写信解释与韦翰的恩怨",
+        "帮助莉迪亚结婚"
+      ]
+    },
+    {
+      "id": "jane_bennet",
+      "canonicalName": "简·班纳特",
+      "role": "班纳特长女",
+      "description": "美丽、温柔、善良，班纳特家大小姐，与彬格莱结婚。",
+      "faction": "班纳特家族",
+      "importance": 8,
+      "coreEvents": [
+        "与彬格莱相爱",
+        "在尼日斐花园生病"
+      ]
+    },
+    {
+      "id": "charles_bingley",
+      "canonicalName": "查尔斯·彬格莱",
+      "role": "富有的单身汉",
+      "description": "友好、随和，尼日斐花园租客，与简结婚。",
+      "faction": "彬格莱家族",
+      "importance": 7,
+      "coreEvents": [
+        "租下尼日斐花园",
+        "离开尼日斐花园",
+        "与简结婚"
+      ]
+    },
+    {
+      "id": "lydia_bennet",
+      "canonicalName": "莉迪亚·班纳特",
+      "role": "班纳特家五女",
+      "description": "轻浮、爱慕虚荣，与韦翰私奔，后经达西帮助结婚。",
+      "faction": "班纳特家族",
+      "importance": 7,
+      "coreEvents": [
+        "与韦翰私奔",
+        "在达西帮助下结婚"
+      ]
+    },
+    {
+      "id": "george_wickham",
+      "canonicalName": "乔治·韦翰",
+      "role": "军官",
+      "description": "外表英俊但品行不端，与莉迪亚私奔，曾试图骗取达西妹妹的感情。",
+      "faction": "民兵团",
+      "importance": 7,
+      "coreEvents": [
+        "向伊丽莎白编造达西的坏话",
+        "与莉迪亚私奔"
+      ]
+    },
+    {
+      "id": "mr_bennet",
+      "canonicalName": "班纳特先生",
+      "role": "班纳特家家长",
+      "description": "讽刺、幽默，偏爱伊丽莎白，对妻子和幼女缺乏管教。",
+      "faction": "班纳特家族",
+      "importance": 7,
+      "coreEvents": [
+        "同意莉迪亚去布莱顿",
+        "得知莉迪亚私奔后悲痛"
+      ]
+    },
+    {
+      "id": "mrs_bennet",
+      "canonicalName": "班纳特太太",
+      "role": "班纳特家女主人",
+      "description": "愚蠢、爱唠叨，一心只想把女儿们嫁出去。",
+      "faction": "班纳特家族",
+      "importance": 7,
+      "coreEvents": [
+        "得知彬格莱到来后欣喜若狂",
+        "因莉迪亚私奔而病倒"
+      ]
+    },
+    {
+      "id": "mary_bennet",
+      "canonicalName": "玛丽·班纳特",
+      "role": "班纳特家三女",
+      "description": "书呆子气，喜欢炫耀才艺，但缺乏智慧。",
+      "faction": "班纳特家族",
+      "importance": 3,
+      "coreEvents": [
+        "在舞会上唱歌",
+        "发表道德说教"
+      ]
+    },
+    {
+      "id": "kitty_bennet",
+      "canonicalName": "凯蒂·班纳特",
+      "role": "班纳特家四女",
+      "description": "易受影响，追随莉迪亚，后有所改善。",
+      "faction": "班纳特家族",
+      "importance": 3,
+      "coreEvents": [
+        "与莉迪亚一起参加舞会",
+        "在莉迪亚私奔后反思"
+      ]
+    },
+    {
+      "id": "caroline_bingley",
+      "canonicalName": "卡罗琳·彬格莱",
+      "role": "彬格莱的妹妹",
+      "description": "势利、傲慢，试图嫁给达西，对伊丽莎白充满敌意。",
+      "faction": "彬格莱家族",
+      "importance": 6,
+      "coreEvents": [
+        "在尼日斐花园招待客人",
+        "写信给简暗示彬格莱将娶达西小姐"
+      ]
+    },
+    {
+      "id": "louisa_hurst",
+      "canonicalName": "路易莎·赫斯特",
+      "role": "彬格莱的姐姐",
+      "description": "与卡罗琳相似，势利冷漠。",
+      "faction": "彬格莱家族",
+      "importance": 3,
+      "coreEvents": [
+        "参加尼日斐花园舞会",
+        "与卡罗琳一起离开"
+      ]
+    },
+    {
+      "id": "mr_hurst",
+      "canonicalName": "赫斯特先生",
+      "role": "路易莎的丈夫",
+      "description": "游手好闲，嗜酒如命。",
+      "faction": "彬格莱家族",
+      "importance": 2,
+      "coreEvents": [
+        "在尼日斐花园打牌",
+        "参加舞会"
+      ]
+    },
+    {
+      "id": "lady_catherine_de_bourgh",
+      "canonicalName": "凯瑟琳·德·包尔夫人",
+      "role": "达西的姨妈",
+      "description": "傲慢、专横，认为伊丽莎白配不上达西。",
+      "faction": "德·包尔家族",
+      "importance": 6,
+      "coreEvents": [
+        "在罗新斯庄园招待伊丽莎白",
+        "威胁伊丽莎白放弃达西"
+      ]
+    },
+    {
+      "id": "anne_de_bourgh",
+      "canonicalName": "安妮·德·包尔",
+      "role": "凯瑟琳夫人的女儿",
+      "description": "体弱多病，沉默寡言，被母亲期望嫁给达西。",
+      "faction": "德·包尔家族",
+      "importance": 3,
+      "coreEvents": [
+        "在罗新斯庄园与伊丽莎白会面",
+        "未与达西结婚"
+      ]
+    },
+    {
+      "id": "mr_collins",
+      "canonicalName": "柯林斯先生",
+      "role": "班纳特家的表侄",
+      "description": "愚蠢、谄媚，牧师，向伊丽莎白求婚被拒后娶了夏绿蒂。",
+      "faction": "班纳特家族/教区",
+      "importance": 6,
+      "coreEvents": [
+        "向伊丽莎白求婚",
+        "与夏绿蒂结婚"
+      ]
+    },
+    {
+      "id": "charlotte_lucas",
+      "canonicalName": "夏绿蒂·卢卡斯",
+      "role": "伊丽莎白的好友",
+      "description": "务实、理性，为生计嫁给柯林斯。",
+      "faction": "卢卡斯家族",
+      "importance": 6,
+      "coreEvents": [
+        "嫁给柯林斯",
+        "邀请伊丽莎白去罗新斯"
+      ]
+    },
+    {
+      "id": "sir_william_lucas",
+      "canonicalName": "威廉·卢卡斯爵士",
+      "role": "卢卡斯家长",
+      "description": "和蔼可亲，曾获爵士头衔。",
+      "faction": "卢卡斯家族",
+      "importance": 3,
+      "coreEvents": [
+        "举办舞会",
+        "介绍柯林斯"
+      ]
+    },
+    {
+      "id": "lady_lucas",
+      "canonicalName": "卢卡斯太太",
+      "role": "夏绿蒂的母亲",
+      "description": "班纳特太太的朋友。",
+      "faction": "卢卡斯家族",
+      "importance": 2,
+      "coreEvents": [
+        "与班纳特太太交谈",
+        "参加舞会"
+      ]
+    },
+    {
+      "id": "colonel_fitzwilliam",
+      "canonicalName": "菲茨威廉上校",
+      "role": "达西的表兄",
+      "description": "有教养、风趣，与伊丽莎白相处融洽。",
+      "faction": "达西家族",
+      "importance": 5,
+      "coreEvents": [
+        "与伊丽莎白在罗新斯交谈",
+        "透露达西拆散彬格莱和简"
+      ]
+    },
+    {
+      "id": "georgiana_darcy",
+      "canonicalName": "乔治安娜·达西",
+      "role": "达西的妹妹",
+      "description": "害羞、善良，钢琴弹得很好。",
+      "faction": "达西家族",
+      "importance": 5,
+      "coreEvents": [
+        "差点与韦翰私奔",
+        "与伊丽莎白成为好友"
+      ]
+    },
+    {
+      "id": "mrs_gardiner",
+      "canonicalName": "嘉丁纳太太",
+      "role": "班纳特太太的弟媳",
+      "description": "聪明、优雅，伊丽莎白信任的长辈。",
+      "faction": "嘉丁纳家族",
+      "importance": 5,
+      "coreEvents": [
+        "与伊丽莎白去彭伯利",
+        "帮助处理莉迪亚私奔"
+      ]
+    },
+    {
+      "id": "mr_gardiner",
+      "canonicalName": "嘉丁纳先生",
+      "role": "班纳特太太的弟弟",
+      "description": "商人，务实可靠。",
+      "faction": "嘉丁纳家族",
+      "importance": 4,
+      "coreEvents": [
+        "与伊丽莎白去彭伯利",
+        "协助寻找莉迪亚"
+      ]
+    },
+    {
+      "id": "mrs_phillips",
+      "canonicalName": "腓利普太太",
+      "role": "班纳特太太的姐姐",
+      "description": "与班纳特太太相似，爱传闲话。",
+      "faction": "腓利普家族",
+      "importance": 2,
+      "coreEvents": [
+        "招待军官",
+        "向班纳特家传递消息"
+      ]
+    },
+    {
+      "id": "mr_denny",
+      "canonicalName": "丹尼先生",
+      "role": "军官",
+      "description": "韦翰的朋友，为人友善。",
+      "faction": "民兵团",
+      "importance": 2,
+      "coreEvents": [
+        "介绍韦翰给班纳特家",
+        "参加舞会"
+      ]
+    },
+    {
+      "id": "colonel_forster",
+      "canonicalName": "福斯特上校",
+      "role": "民兵团指挥官",
+      "description": "负责管理军官。",
+      "faction": "民兵团",
+      "importance": 2,
+      "coreEvents": [
+        "驻扎在麦里屯",
+        "通知班纳特家莉迪亚私奔"
+      ]
+    },
+    {
+      "id": "mrs_forster",
+      "canonicalName": "福斯特太太",
+      "role": "福斯特上校的妻子",
+      "description": "与莉迪亚关系亲密。",
+      "faction": "民兵团",
+      "importance": 2,
+      "coreEvents": [
+        "邀请莉迪亚去布莱顿",
+        "发现莉迪亚私奔"
+      ]
+    },
+    {
+      "id": "miss_de_bourgh",
+      "canonicalName": "德·包尔小姐",
+      "role": "凯瑟琳夫人的女儿",
+      "description": "与安妮·德·包尔同一人，避免重复。",
+      "faction": "德·包尔家族",
+      "importance": 3,
+      "coreEvents": [
+        "在罗新斯庄园与伊丽莎白会面",
+        "未与达西结婚"
+      ]
+    },
+    {
+      "id": "mr_jones",
+      "canonicalName": "琼斯先生",
+      "role": "本地药剂师",
+      "description": "为简看病。",
+      "faction": "无",
+      "importance": 1,
+      "coreEvents": [
+        "为简治疗感冒"
+      ]
+    },
+    {
+      "id": "mr_robinson",
+      "canonicalName": "鲁宾逊先生",
+      "role": "彬格莱的朋友",
+      "description": "在舞会上与班纳特太太交谈。",
+      "faction": "无",
+      "importance": 1,
+      "coreEvents": [
+        "在舞会上与班纳特太太交谈"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "elizabeth_bennet",
+      "target": "fitzwilliam_darcy",
+      "type": "夫妻",
+      "description": "最终结为夫妻，克服傲慢与偏见。",
+      "strength": 10,
+      "coreEvents": [
+        "达西第一次求婚被拒",
+        "伊丽莎白接受第二次求婚"
+      ]
+    },
+    {
+      "source": "elizabeth_bennet",
+      "target": "jane_bennet",
+      "type": "姐妹",
+      "description": "关系亲密，互相倾诉心事。",
+      "strength": 9,
+      "coreEvents": [
+        "简在尼日斐花园生病时伊丽莎白照顾",
+        "伊丽莎白向简透露达西求婚"
+      ]
+    },
+    {
+      "source": "jane_bennet",
+      "target": "charles_bingley",
+      "type": "夫妻",
+      "description": "真心相爱，最终结婚。",
+      "strength": 9,
+      "coreEvents": [
+        "彬格莱离开又返回",
+        "结婚"
+      ]
+    },
+    {
+      "source": "lydia_bennet",
+      "target": "george_wickham",
+      "type": "夫妻",
+      "description": "私奔后结婚，但婚姻不幸福。",
+      "strength": 5,
+      "coreEvents": [
+        "私奔",
+        "达西安排结婚"
+      ]
+    },
+    {
+      "source": "mr_bennet",
+      "target": "mrs_bennet",
+      "type": "夫妻",
+      "description": "性格不合，丈夫常嘲讽妻子。",
+      "strength": 4,
+      "coreEvents": [
+        "班纳特先生对妻子不耐烦",
+        "妻子为女儿婚事唠叨"
+      ]
+    },
+    {
+      "source": "elizabeth_bennet",
+      "target": "mr_collins",
+      "type": "表亲",
+      "description": "柯林斯曾向伊丽莎白求婚被拒。",
+      "strength": 2,
+      "coreEvents": [
+        "柯林斯求婚被拒"
+      ]
+    },
+    {
+      "source": "charlotte_lucas",
+      "target": "mr_collins",
+      "type": "夫妻",
+      "description": "为生计结婚，务实无爱。",
+      "strength": 4,
+      "coreEvents": [
+        "夏绿蒂接受柯林斯求婚",
+        "婚后生活"
+      ]
+    },
+    {
+      "source": "elizabeth_bennet",
+      "target": "charlotte_lucas",
+      "type": "朋友",
+      "description": "好友，但对婚姻观有分歧。",
+      "strength": 7,
+      "coreEvents": [
+        "伊丽莎白拜访夏绿蒂",
+        "伊丽莎白对夏绿蒂的婚姻感到失望"
+      ]
+    },
+    {
+      "source": "fitzwilliam_darcy",
+      "target": "caroline_bingley",
+      "type": "朋友",
+      "description": "彬格莱的妹妹，试图讨好达西但失败。",
+      "strength": 3,
+      "coreEvents": [
+        "卡罗琳向达西示好",
+        "达西对她冷淡"
+      ]
+    },
+    {
+      "source": "fitzwilliam_darcy",
+      "target": "charles_bingley",
+      "type": "朋友",
+      "description": "好友，达西曾劝彬格莱离开简。",
+      "strength": 8,
+      "coreEvents": [
+        "达西让彬格莱离开",
+        "达西后来促成复合"
+      ]
+    },
+    {
+      "source": "fitzwilliam_darcy",
+      "target": "george_wickham",
+      "type": "敌人",
+      "description": "韦翰曾试图诱拐达西的妹妹并败坏达西名声。",
+      "strength": 9,
+      "coreEvents": [
+        "韦翰造谣",
+        "达西揭露真相"
+      ]
+    },
+    {
+      "source": "elizabeth_bennet",
+      "target": "george_wickham",
+      "type": "朋友",
+      "description": "起初被韦翰吸引，后认清其本质。",
+      "strength": 4,
+      "coreEvents": [
+        "韦翰向伊丽莎白诉苦",
+        "伊丽莎白发现真相"
+      ]
+    },
+    {
+      "source": "lady_catherine_de_bourgh",
+      "target": "elizabeth_bennet",
+      "type": "敌人",
+      "description": "凯瑟琳夫人反对伊丽莎白与达西结婚。",
+      "strength": 8,
+      "coreEvents": [
+        "凯瑟琳夫人威胁伊丽莎白",
+        "伊丽莎白拒绝妥协"
+      ]
+    },
+    {
+      "source": "lady_catherine_de_bourgh",
+      "target": "fitzwilliam_darcy",
+      "type": "姨妈",
+      "description": "达西的姨妈，希望达西娶她女儿。",
+      "strength": 6,
+      "coreEvents": [
+        "凯瑟琳夫人要求达西不娶伊丽莎白",
+        "达西反抗"
+      ]
+    },
+    {
+      "source": "fitzwilliam_darcy",
+      "target": "colonel_fitzwilliam",
+      "type": "表兄弟",
+      "description": "关系良好，上校是达西的伙伴。",
+      "strength": 7,
+      "coreEvents": [
+        "一起在罗新斯",
+        "上校透露达西拆散彬格莱"
+      ]
+    },
+    {
+      "source": "fitzwilliam_darcy",
+      "target": "georgiana_darcy",
+      "type": "兄妹",
+      "description": "达西保护妹妹，关系亲密。",
+      "strength": 9,
+      "coreEvents": [
+        "达西阻止韦翰诱拐",
+        "妹妹与伊丽莎白成为好友"
+      ]
+    },
+    {
+      "source": "elizabeth_bennet",
+      "target": "mrs_gardiner",
+      "type": "舅母",
+      "description": "伊丽莎白尊敬并信任的舅母。",
+      "strength": 8,
+      "coreEvents": [
+        "一起去彭伯利",
+        "舅母帮助处理莉迪亚私奔"
+      ]
+    },
+    {
+      "source": "mr_bennet",
+      "target": "elizabeth_bennet",
+      "type": "父女",
+      "description": "班纳特先生偏爱伊丽莎白。",
+      "strength": 8,
+      "coreEvents": [
+        "伊丽莎白为父亲辩护",
+        "父亲同意她拒绝柯林斯"
+      ]
+    },
+    {
+      "source": "mrs_bennet",
+      "target": "lydia_bennet",
+      "type": "母女",
+      "description": "班纳特太太溺爱莉迪亚。",
+      "strength": 6,
+      "coreEvents": [
+        "允许莉迪亚去布莱顿",
+        "莉迪亚私奔后崩溃"
+      ]
+    },
+    {
+      "source": "jane_bennet",
+      "target": "caroline_bingley",
+      "type": "朋友",
+      "description": "表面友好，但卡罗琳虚伪。",
+      "strength": 3,
+      "coreEvents": [
+        "卡罗琳写信给简",
+        "简被欺骗"
+      ]
+    },
+    {
+      "source": "mr_collins",
+      "target": "lady_catherine_de_bourgh",
+      "type": "上下级",
+      "description": "柯林斯是凯瑟琳夫人的牧师，谄媚奉承。",
+      "strength": 6,
+      "coreEvents": [
+        "柯林斯称赞凯瑟琳夫人",
+        "柯林斯听从她的指示"
+      ]
+    },
+    {
+      "source": "elizabeth_bennet",
+      "target": "anne_de_bourgh",
+      "type": "朋友",
+      "description": "伊丽莎白同情安妮的处境。",
+      "strength": 2,
+      "coreEvents": [
+        "在罗新斯会面",
+        "伊丽莎白认为安妮被母亲控制"
+      ]
+    },
+    {
+      "source": "lydia_bennet",
+      "target": "kitty_bennet",
+      "type": "姐妹",
+      "description": "莉迪亚影响凯蒂，关系密切。",
+      "strength": 5,
+      "coreEvents": [
+        "一起参加舞会",
+        "莉迪亚私奔后凯蒂反思"
+      ]
+    },
+    {
+      "source": "mr_bennet",
+      "target": "mr_collins",
+      "type": "表亲",
+      "description": "班纳特先生对柯林斯感到厌烦。",
+      "strength": 3,
+      "coreEvents": [
+        "柯林斯来访",
+        "班纳特先生讽刺他"
+      ]
+    },
+    {
+      "source": "fitzwilliam_darcy",
+      "target": "mrs_gardiner",
+      "type": "朋友",
+      "description": "达西对嘉丁纳夫妇友好，因伊丽莎白的关系。",
+      "strength": 5,
+      "coreEvents": [
+        "在彭伯利接待嘉丁纳夫妇",
+        "帮助寻找莉迪亚"
+      ]
+    },
+    {
+      "source": "elizabeth_bennet",
+      "target": "mary_bennet",
+      "type": "姐妹",
+      "description": "关系一般，玛丽不合群。",
+      "strength": 3,
+      "coreEvents": [
+        "玛丽在舞会上献丑",
+        "伊丽莎白不认同玛丽的说教"
+      ]
+    },
+    {
+      "source": "charles_bingley",
+      "target": "caroline_bingley",
+      "type": "兄妹",
+      "description": "彬格莱受妹妹影响但最终坚持自己。",
+      "strength": 6,
+      "coreEvents": [
+        "卡罗琳劝他离开简",
+        "彬格莱最终与简结婚"
+      ]
+    },
+    {
+      "source": "mr_gardiner",
+      "target": "mrs_gardiner",
+      "type": "夫妻",
+      "description": "和睦的夫妻关系。",
+      "strength": 8,
+      "coreEvents": [
+        "一起旅行",
+        "共同处理莉迪亚事件"
+      ]
+    },
+    {
+      "source": "george_wickham",
+      "target": "colonel_forster",
+      "type": "上下级",
+      "description": "韦翰是福斯特上校手下的军官。",
+      "strength": 3,
+      "coreEvents": [
+        "韦翰驻扎在麦里屯",
+        "私奔后上校通知班纳特家"
+      ]
+    },
+    {
+      "source": "elizabeth_bennet",
+      "target": "sir_william_lucas",
+      "type": "朋友",
+      "description": "伊丽莎白尊敬卢卡斯爵士。",
+      "strength": 4,
+      "coreEvents": [
+        "参加卢卡斯家的舞会",
+        "与卢卡斯爵士交谈"
+      ]
+    },
+    {
+      "source": "jane_bennet",
+      "target": "charlotte_lucas",
+      "type": "朋友",
+      "description": "简与夏绿蒂关系友好。",
+      "strength": 5,
+      "coreEvents": [
+        "夏绿蒂结婚后简拜访",
+        "简理解夏绿蒂的选择"
+      ]
+    }
+  ],
+  "keyEvents": [
+    {
+      "title": "彬格莱先生租下尼日斐花园",
+      "description": "彬格莱先生租下尼日斐花园，成为班纳特家的邻居，引发当地社交圈关注。",
+      "relatedCharacters": [
+        "charles_bingley",
+        "mrs_bennet",
+        "mr_bennet"
+      ],
+      "chapter": 1
+    },
+    {
+      "title": "麦里屯舞会",
+      "description": "在麦里屯舞会上，达西傲慢无礼，拒绝与伊丽莎白跳舞，给伊丽莎白留下坏印象。",
+      "relatedCharacters": [
+        "elizabeth_bennet",
+        "fitzwilliam_darcy",
+        "charles_bingley",
+        "jane_bennet"
+      ],
+      "chapter": 3
+    },
+    {
+      "title": "简在尼日斐花园生病",
+      "description": "简冒雨去尼日斐花园后生病，伊丽莎白去照顾她，与达西和彬格莱一家相处。",
+      "relatedCharacters": [
+        "jane_bennet",
+        "elizabeth_bennet",
+        "fitzwilliam_darcy",
+        "caroline_bingley"
+      ],
+      "chapter": 7
+    },
+    {
+      "title": "韦翰向伊丽莎白编造达西的坏话",
+      "description": "韦翰在麦里屯向伊丽莎白讲述达西如何亏待他，使伊丽莎白对达西产生偏见。",
+      "relatedCharacters": [
+        "elizabeth_bennet",
+        "george_wickham",
+        "fitzwilliam_darcy"
+      ],
+      "chapter": 10
+    },
+    {
+      "title": "柯林斯先生来访并向伊丽莎白求婚",
+      "description": "柯林斯先生为继承班纳特家财产而来，向伊丽莎白求婚，被伊丽莎白坚决拒绝。",
+      "relatedCharacters": [
+        "mr_collins",
+        "elizabeth_bennet",
+        "mrs_bennet",
+        "mr_bennet"
+      ],
+      "chapter": 12
+    },
+    {
+      "title": "夏绿蒂·卢卡斯接受柯林斯求婚",
+      "description": "夏绿蒂为经济保障接受柯林斯的求婚，伊丽莎白感到震惊和失望。",
+      "relatedCharacters": [
+        "charlotte_lucas",
+        "mr_collins",
+        "elizabeth_bennet"
+      ],
+      "chapter": 15
+    },
+    {
+      "title": "伊丽莎白拜访罗新斯庄园",
+      "description": "伊丽莎白和夏绿蒂夫妇拜访凯瑟琳·德·包尔夫人，与达西和菲茨威廉上校相遇。",
+      "relatedCharacters": [
+        "elizabeth_bennet",
+        "lady_catherine_de_bourgh",
+        "fitzwilliam_darcy",
+        "colonel_fitzwilliam",
+        "charlotte_lucas"
+      ],
+      "chapter": 18
+    },
+    {
+      "title": "达西第一次向伊丽莎白求婚",
+      "description": "达西在罗新斯庄园向伊丽莎白求婚，言语傲慢，被伊丽莎白愤怒拒绝，并指责他拆散简和彬格莱及亏待韦翰。",
+      "relatedCharacters": [
+        "fitzwilliam_darcy",
+        "elizabeth_bennet"
+      ],
+      "chapter": 20
+    },
+    {
+      "title": "达西写信解释",
+      "description": "达西写信给伊丽莎白，解释韦翰的真相和拆散彬格莱的原因，伊丽莎白开始改变看法。",
+      "relatedCharacters": [
+        "fitzwilliam_darcy",
+        "elizabeth_bennet"
+      ],
+      "chapter": 25
+    },
+    {
+      "title": "伊丽莎白与嘉丁纳夫妇游览彭伯利",
+      "description": "伊丽莎白与舅父母游览达西的庄园彭伯利，意外遇见达西，达西态度大变，礼貌接待。",
+      "relatedCharacters": [
+        "elizabeth_bennet",
+        "fitzwilliam_darcy",
+        "mrs_gardiner",
+        "mr_gardiner"
+      ],
+      "chapter": 30
+    },
+    {
+      "title": "莉迪亚与韦翰私奔",
+      "description": "莉迪亚与韦翰私奔，班纳特家陷入危机，达西暗中帮助找到他们并安排结婚。",
+      "relatedCharacters": [
+        "lydia_bennet",
+        "george_wickham",
+        "fitzwilliam_darcy",
+        "mr_bennet",
+        "mrs_gardiner"
+      ],
+      "chapter": 35
+    },
+    {
+      "title": "达西促成莉迪亚的婚事",
+      "description": "达西找到韦翰并还清他的债务，迫使韦翰与莉迪亚结婚，保全班纳特家名声。",
+      "relatedCharacters": [
+        "fitzwilliam_darcy",
+        "george_wickham",
+        "lydia_bennet",
+        "mrs_gardiner"
+      ],
+      "chapter": 40
+    },
+    {
+      "title": "彬格莱与简订婚",
+      "description": "彬格莱返回尼日斐花园，向简求婚，两人终成眷属。",
+      "relatedCharacters": [
+        "charles_bingley",
+        "jane_bennet",
+        "elizabeth_bennet"
+      ],
+      "chapter": 45
+    },
+    {
+      "title": "凯瑟琳夫人威胁伊丽莎白",
+      "description": "凯瑟琳夫人要求伊丽莎白放弃达西，伊丽莎白拒绝，凯瑟琳夫人转而向达西施压，反而促成达西决心求婚。",
+      "relatedCharacters": [
+        "lady_catherine_de_bourgh",
+        "elizabeth_bennet",
+        "fitzwilliam_darcy"
+      ],
+      "chapter": 50
+    },
+    {
+      "title": "达西与伊丽莎白订婚",
+      "description": "达西第二次向伊丽莎白求婚，伊丽莎白欣然接受，两人克服傲慢与偏见。",
+      "relatedCharacters": [
+        "fitzwilliam_darcy",
+        "elizabeth_bennet"
+      ],
+      "chapter": 55
+    }
+  ],
+  "createdAt": "2026-06-01T10:35:20.639Z",
+  "updatedAt": "2026-06-01T10:35:20.639Z"
+}

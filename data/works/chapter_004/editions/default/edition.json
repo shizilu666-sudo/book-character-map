@@ -1,0 +1,22 @@
+{
+  "id": "default",
+  "workId": "chapter_004",
+  "label": "默认版本",
+  "translator": null,
+  "publisher": null,
+  "year": null,
+  "isbn": null,
+  "language": "zh",
+  "source": "ai",
+  "chapterCount": null,
+  "characterNames": {
+    "su_nian": "苏念",
+    "zhou_xiaotang": "周小棠",
+    "lin_yu": "林屿",
+    "da_cai_a_yi": "打菜阿姨",
+    "lu_xuezhang": "陆学长"
+  },
+  "characterAliases": {},
+  "chapterMapping": {},
+  "createdAt": "2026-06-01T15:31:57.342Z"
+}

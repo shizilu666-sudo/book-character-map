@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+    height: 100vh;
+    background: #080706;
+    color: #E7E0D4;
+    font-variant-numeric: tabular-nums;
+  }
+
+  #root { height: 100vh; overflow: hidden; }
+
+  [class*="overflow-y"] { scroll-behavior: smooth; }
+
+  ::-webkit-scrollbar { width: 3px; height: 3px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #302B25; border-radius: 99px; }
+  ::-webkit-scrollbar-thumb:hover { background: #4A4034; }
+
+  ::selection { background: rgba(181,143,87,0.3); color: #F3ECDD; }
+}
+
+@layer components {
+  .panel {
+    background: #100F0D;
+    border: 1px solid #302B25;
+    border-radius: 2px;
+    box-shadow: 0 18px 70px rgba(0,0,0,0.34);
+  }
+
+  .panel-inset {
+    background: #0B0A09;
+    border: 1px solid #25211D;
+    border-radius: 2px;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 font-medium transition-colors duration-150 disabled:opacity-30 disabled:cursor-not-allowed;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    background: #B58F57;
+    color: #17120C;
+    border: 1px solid #B58F57;
+    border-radius: 2px;
+  }
+  .btn-primary:hover:not(:disabled) { background: #C6A46D; border-color: #C6A46D; }
+
+  .btn-secondary {
+    @apply px-4 py-2 font-medium transition-colors duration-150;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    background: transparent;
+    color: #B3AA9E;
+    border: 1px solid #39332B;
+    border-radius: 2px;
+  }
+  .btn-secondary:hover { background: #171410; color: #E7E0D4; border-color: #5B4B38; }
+
+  .btn-ghost {
+    @apply w-8 h-8 flex items-center justify-center transition-colors duration-150;
+    color: #8E857A;
+    border-radius: 2px;
+  }
+  .btn-ghost:hover { background: #171410; color: #D0C4B4; }
+  .btn-ghost.active { color: #C6A46D; }
+
+  .input {
+    @apply w-full px-3 py-2 transition-colors duration-150;
+    font-size: 0.8125rem;
+    line-height: 1.6;
+    background: #0B0A09;
+    border: 1px solid #39332B;
+    border-radius: 2px;
+    color: #E7E0D4;
+  }
+  .input::placeholder { color: #756D63; }
+  .input:focus { outline: none; border-color: #B58F57; box-shadow: 0 0 0 2px rgba(181,143,87,0.12); }
+
+  .tag {
+    @apply inline-flex items-center px-2 py-0.5 font-medium;
+    font-size: 0.6875rem;
+    line-height: 1.4;
+    background: #1B1814;
+    color: #B3AA9E;
+    border-radius: 99px;
+  }
+
+  .tag-accent {
+    background: rgba(181,143,87,0.14);
+    color: #C6A46D;
+  }
+
+  .graph-toolbar-btn {
+    @apply w-8 h-8 flex items-center justify-center transition-colors duration-150;
+    background: rgba(16,15,13,0.88);
+    border: 1px solid #302B25;
+    border-radius: 2px;
+    color: #8E857A;
+  }
+  .graph-toolbar-btn:hover { background: #1B1814; color: #D0C4B4; border-color: #5B4B38; }
+
+  .literary-title {
+    font-family: Georgia, "Noto Serif SC", "Songti SC", SimSun, serif;
+    letter-spacing: 0.06em;
+    font-weight: 500;
+  }
+
+  .eyebrow {
+    color: #B58F57;
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.625rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  .drawer-shell {
+    background: rgba(14,13,11,0.94);
+    box-shadow: 12px 0 36px rgba(0,0,0,0.18);
+  }
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+.spinner {
+  width: 16px; height: 16px;
+  border: 2px solid #302B25;
+  border-top-color: #B58F57;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.animate-fade-in { animation: fade-in 0.15s ease-out; }
+
+input[type="range"] { -webkit-appearance: none; appearance: none; background: transparent; cursor: pointer; width: 100%; }
+input[type="range"]::-webkit-slider-track { height: 2px; background: #302B25; border-radius: 99px; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 10px; height: 10px; background: #B58F57; border-radius: 50%; margin-top: -4px; }
+input[type="range"]::-moz-range-track { height: 2px; background: #302B25; border-radius: 99px; }
+input[type="range"]::-moz-range-thumb { width: 10px; height: 10px; background: #B58F57; border-radius: 50%; border: none; }
+
+.line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }

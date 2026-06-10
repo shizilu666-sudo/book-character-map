@@ -1,0 +1,1044 @@
+{
+  "id": "简爱",
+  "title": "简爱",
+  "summary": "孤女简爱在洛伍德学校受尽磨难，后到桑菲尔德庄园任家庭教师，与主人罗切斯特相爱。在婚礼上发现罗切斯特有疯妻后出走，经历流浪后被里弗斯兄妹收留，最终回到失明的罗切斯特身边，获得幸福。",
+  "characters": [
+    {
+      "id": "jane_eyre",
+      "canonicalName": "简·爱",
+      "role": "主人公",
+      "description": "孤女，家庭教师，性格坚强独立，追求平等与真爱。",
+      "faction": "无特定阵营",
+      "importance": 10,
+      "coreEvents": [
+        "反抗里德太太虐待",
+        "离开洛伍德学校",
+        "拒绝罗切斯特的求婚",
+        "发现疯妻后出走",
+        "与罗切斯特重逢"
+      ]
+    },
+    {
+      "id": "edward_rochester",
+      "canonicalName": "爱德华·罗切斯特",
+      "role": "男主人公",
+      "description": "桑菲尔德庄园主人，性格深沉复杂，深爱简爱。",
+      "faction": "桑菲尔德庄园",
+      "importance": 10,
+      "coreEvents": [
+        "与简爱相识相爱",
+        "隐瞒疯妻真相",
+        "婚礼被中断",
+        "失明并失去一只手",
+        "与简爱重逢结婚"
+      ]
+    },
+    {
+      "id": "bertha_mason",
+      "canonicalName": "伯莎·梅森",
+      "role": "罗切斯特的疯妻",
+      "description": "罗切斯特的妻子，患有精神疾病，被关在阁楼。",
+      "faction": "桑菲尔德庄园",
+      "importance": 7,
+      "coreEvents": [
+        "袭击梅森",
+        "撕毁简爱的婚纱",
+        "放火导致罗切斯特失明",
+        "跳楼身亡"
+      ]
+    },
+    {
+      "id": "st_john_rivers",
+      "canonicalName": "圣约翰·里弗斯",
+      "role": "牧师，简爱的表兄",
+      "description": "虔诚的传教士，曾向简爱求婚。",
+      "faction": "里弗斯家族",
+      "importance": 8,
+      "coreEvents": [
+        "收留简爱",
+        "发现简爱是表妹",
+        "向简爱求婚",
+        "前往印度传教"
+      ]
+    },
+    {
+      "id": "helen_burns",
+      "canonicalName": "海伦·彭斯",
+      "role": "简爱在洛伍德的朋友",
+      "description": "虔诚善良的女孩，因肺病早逝。",
+      "faction": "洛伍德学校",
+      "importance": 6,
+      "coreEvents": [
+        "与简爱成为朋友",
+        "受罚时保持沉默",
+        "因病去世"
+      ]
+    },
+    {
+      "id": "mrs_reed",
+      "canonicalName": "里德太太",
+      "role": "简爱的舅妈",
+      "description": "冷漠自私的监护人，虐待简爱。",
+      "faction": "盖茨黑德府",
+      "importance": 5,
+      "coreEvents": [
+        "将简爱关进红房子",
+        "送简爱去洛伍德",
+        "临终前告知简爱有叔父遗产"
+      ]
+    },
+    {
+      "id": "john_reed",
+      "canonicalName": "约翰·里德",
+      "role": "里德太太的儿子",
+      "description": "粗暴的男孩，曾殴打简爱。",
+      "faction": "盖茨黑德府",
+      "importance": 3,
+      "coreEvents": [
+        "欺负简爱",
+        "被简爱反抗",
+        "长大后自杀"
+      ]
+    },
+    {
+      "id": "eliza_reed",
+      "canonicalName": "伊丽莎·里德",
+      "role": "里德太太的女儿",
+      "description": "冷漠自私，后成为修女。",
+      "faction": "盖茨黑德府",
+      "importance": 2,
+      "coreEvents": [
+        "与简爱关系冷淡",
+        "成为修女"
+      ]
+    },
+    {
+      "id": "georgiana_reed",
+      "canonicalName": "乔治安娜·里德",
+      "role": "里德太太的女儿",
+      "description": "虚荣轻浮，后嫁入豪门。",
+      "faction": "盖茨黑德府",
+      "importance": 2,
+      "coreEvents": [
+        "与简爱争吵",
+        "结婚"
+      ]
+    },
+    {
+      "id": "bessie_leaven",
+      "canonicalName": "贝茜·李",
+      "role": "盖茨黑德府的仆佣",
+      "description": "对简爱友善的女仆。",
+      "faction": "盖茨黑德府",
+      "importance": 3,
+      "coreEvents": [
+        "照顾简爱",
+        "给简爱讲故事",
+        "与简爱告别"
+      ]
+    },
+    {
+      "id": "mr_lloyd",
+      "canonicalName": "劳埃德先生",
+      "role": "药剂师",
+      "description": "建议里德太太送简爱去学校。",
+      "faction": "无",
+      "importance": 2,
+      "coreEvents": [
+        "为简爱诊治",
+        "建议送简爱上学"
+      ]
+    },
+    {
+      "id": "mr_brocklehurst",
+      "canonicalName": "布洛克赫斯特先生",
+      "role": "洛伍德学校司库",
+      "description": "伪善的牧师，苛刻对待学生。",
+      "faction": "洛伍德学校",
+      "importance": 5,
+      "coreEvents": [
+        "公开羞辱简爱",
+        "削减饮食",
+        "被谭波尔小姐反抗"
+      ]
+    },
+    {
+      "id": "miss_temple",
+      "canonicalName": "谭波尔小姐",
+      "role": "洛伍德学校学监",
+      "description": "善良公正的女教师，简爱的榜样。",
+      "faction": "洛伍德学校",
+      "importance": 5,
+      "coreEvents": [
+        "为简爱辩护",
+        "教导海伦和简爱",
+        "结婚后离开学校"
+      ]
+    },
+    {
+      "id": "maria_temple",
+      "canonicalName": "玛丽亚·谭波尔",
+      "role": "谭波尔小姐的妹妹？",
+      "description": "谭波尔小姐的妹妹（待确认），但书中未提及。",
+      "faction": "洛伍德学校",
+      "importance": 1,
+      "coreEvents": [
+        "无"
+      ]
+    },
+    {
+      "id": "miss_scatcherd",
+      "canonicalName": "斯卡查德小姐",
+      "role": "洛伍德学校教师",
+      "description": "严厉刻薄的教师。",
+      "faction": "洛伍德学校",
+      "importance": 2,
+      "coreEvents": [
+        "惩罚海伦",
+        "批评简爱"
+      ]
+    },
+    {
+      "id": "alice_fairfax",
+      "canonicalName": "爱丽丝·费尔法克斯",
+      "role": "桑菲尔德庄园管家",
+      "description": "和善的老太太。",
+      "faction": "桑菲尔德庄园",
+      "importance": 4,
+      "coreEvents": [
+        "接待简爱",
+        "讲述庄园历史",
+        "为简爱和罗切斯特牵线"
+      ]
+    },
+    {
+      "id": "adele_varens",
+      "canonicalName": "阿黛勒·瓦伦",
+      "role": "罗切斯特的养女",
+      "description": "法国舞女的女儿，活泼可爱。",
+      "faction": "桑菲尔德庄园",
+      "importance": 4,
+      "coreEvents": [
+        "成为简爱学生",
+        "表演舞蹈",
+        "去学校读书"
+      ]
+    },
+    {
+      "id": "sophie",
+      "canonicalName": "索菲",
+      "role": "阿黛勒的保姆",
+      "description": "法国保姆。",
+      "faction": "桑菲尔德庄园",
+      "importance": 2,
+      "coreEvents": [
+        "照顾阿黛勒",
+        "与简爱交流"
+      ]
+    },
+    {
+      "id": "mrs_pool",
+      "canonicalName": "普尔太太",
+      "role": "桑菲尔德庄园的女仆",
+      "description": "负责照顾疯女人伯莎的女仆。",
+      "faction": "桑菲尔德庄园",
+      "importance": 3,
+      "coreEvents": [
+        "看守伯莎",
+        "被简爱怀疑"
+      ]
+    },
+    {
+      "id": "richard_mason",
+      "canonicalName": "理查德·梅森",
+      "role": "伯莎的兄弟",
+      "description": "懦弱的绅士，被伯莎袭击。",
+      "faction": "梅森家族",
+      "importance": 4,
+      "coreEvents": [
+        "被伯莎咬伤",
+        "阻止婚礼",
+        "告知简爱真相"
+      ]
+    },
+    {
+      "id": "blanche_ingram",
+      "canonicalName": "布兰奇·英格拉姆",
+      "role": "贵族小姐",
+      "description": "美貌高傲，曾与罗切斯特调情。",
+      "faction": "英格拉姆家族",
+      "importance": 3,
+      "coreEvents": [
+        "参加桑菲尔德派对",
+        "被罗切斯特利用",
+        "最终未嫁罗切斯特"
+      ]
+    },
+    {
+      "id": "lady_ingram",
+      "canonicalName": "英格拉姆夫人",
+      "role": "布兰奇的母亲",
+      "description": "势利的贵族妇人。",
+      "faction": "英格拉姆家族",
+      "importance": 2,
+      "coreEvents": [
+        "参加派对",
+        "看不起简爱"
+      ]
+    },
+    {
+      "id": "colonel_ingram",
+      "canonicalName": "英格拉姆上校",
+      "role": "布兰奇的兄弟",
+      "description": "贵族军官。",
+      "faction": "英格拉姆家族",
+      "importance": 2,
+      "coreEvents": [
+        "参加派对"
+      ]
+    },
+    {
+      "id": "mr_eshton",
+      "canonicalName": "埃希顿先生",
+      "role": "乡绅",
+      "description": "桑菲尔德的客人。",
+      "faction": "埃希顿家族",
+      "importance": 2,
+      "coreEvents": [
+        "参加派对"
+      ]
+    },
+    {
+      "id": "mrs_eshton",
+      "canonicalName": "埃希顿太太",
+      "role": "埃希顿先生的妻子",
+      "description": "乡绅太太。",
+      "faction": "埃希顿家族",
+      "importance": 2,
+      "coreEvents": [
+        "参加派对"
+      ]
+    },
+    {
+      "id": "amy_eshton",
+      "canonicalName": "艾米·埃希顿",
+      "role": "埃希顿夫妇的女儿",
+      "description": "年轻小姐。",
+      "faction": "埃希顿家族",
+      "importance": 2,
+      "coreEvents": [
+        "参加派对"
+      ]
+    },
+    {
+      "id": "louisa_eshton",
+      "canonicalName": "路易莎·埃希顿",
+      "role": "埃希顿夫妇的女儿",
+      "description": "年轻小姐。",
+      "faction": "埃希顿家族",
+      "importance": 2,
+      "coreEvents": [
+        "参加派对"
+      ]
+    },
+    {
+      "id": "mary_ingram",
+      "canonicalName": "玛丽·英格拉姆",
+      "role": "布兰奇的姐妹",
+      "description": "贵族小姐。",
+      "faction": "英格拉姆家族",
+      "importance": 2,
+      "coreEvents": [
+        "参加派对"
+      ]
+    },
+    {
+      "id": "mr_wood",
+      "canonicalName": "伍德先生",
+      "role": "牧师",
+      "description": "为简爱和罗切斯特主持婚礼的牧师。",
+      "faction": "教会",
+      "importance": 2,
+      "coreEvents": [
+        "主持婚礼",
+        "被梅森打断"
+      ]
+    },
+    {
+      "id": "diana_rivers",
+      "canonicalName": "黛安娜·里弗斯",
+      "role": "圣约翰的妹妹，简爱的表姐",
+      "description": "善良聪慧的女性。",
+      "faction": "里弗斯家族",
+      "importance": 5,
+      "coreEvents": [
+        "收留简爱",
+        "与简爱成为朋友",
+        "继承遗产"
+      ]
+    },
+    {
+      "id": "mary_rivers",
+      "canonicalName": "玛丽·里弗斯",
+      "role": "圣约翰的妹妹，简爱的表姐",
+      "description": "与黛安娜相似，温和善良。",
+      "faction": "里弗斯家族",
+      "importance": 5,
+      "coreEvents": [
+        "收留简爱",
+        "与简爱成为朋友",
+        "继承遗产"
+      ]
+    },
+    {
+      "id": "hannah",
+      "canonicalName": "汉娜",
+      "role": "里弗斯家的女仆",
+      "description": "忠实的仆人。",
+      "faction": "里弗斯家族",
+      "importance": 2,
+      "coreEvents": [
+        "帮助简爱",
+        "对简爱友好"
+      ]
+    },
+    {
+      "id": "john_eyre",
+      "canonicalName": "约翰·爱",
+      "role": "简爱的叔父",
+      "description": "马德拉的酒商，留给简爱遗产。",
+      "faction": "爱家族",
+      "importance": 4,
+      "coreEvents": [
+        "与简爱通信",
+        "去世后留遗产给简爱"
+      ]
+    },
+    {
+      "id": "mr_eyre",
+      "canonicalName": "爱先生",
+      "role": "简爱的父亲",
+      "description": "穷牧师，早逝。",
+      "faction": "爱家族",
+      "importance": 2,
+      "coreEvents": [
+        "与里德小姐结婚",
+        "去世"
+      ]
+    },
+    {
+      "id": "mrs_eyre",
+      "canonicalName": "爱太太",
+      "role": "简爱的母亲",
+      "description": "里德小姐，与家人断绝关系。",
+      "faction": "里德家族",
+      "importance": 2,
+      "coreEvents": [
+        "嫁给穷牧师",
+        "去世"
+      ]
+    },
+    {
+      "id": "robert_leaven",
+      "canonicalName": "罗伯特·利文",
+      "role": "车夫",
+      "description": "贝茜的丈夫。",
+      "faction": "盖茨黑德府",
+      "importance": 1,
+      "coreEvents": [
+        "与贝茜结婚"
+      ]
+    },
+    {
+      "id": "miss_gryce",
+      "canonicalName": "格莱斯小姐",
+      "role": "洛伍德学校教师",
+      "description": "普通教师。",
+      "faction": "洛伍德学校",
+      "importance": 1,
+      "coreEvents": [
+        "任教"
+      ]
+    },
+    {
+      "id": "madame_pierrot",
+      "canonicalName": "皮埃罗夫人",
+      "role": "阿黛勒的舞蹈老师？",
+      "description": "舞蹈教师。",
+      "faction": "无",
+      "importance": 1,
+      "coreEvents": [
+        "教阿黛勒舞蹈"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "jane_eyre",
+      "target": "edward_rochester",
+      "type": "恋人",
+      "description": "简爱与罗切斯特相爱，经历波折后结婚。",
+      "strength": 10,
+      "coreEvents": [
+        "表白",
+        "婚礼中断",
+        "重逢"
+      ]
+    },
+    {
+      "source": "edward_rochester",
+      "target": "bertha_mason",
+      "type": "夫妻",
+      "description": "罗切斯特被迫娶伯莎，伯莎疯癫后被关。",
+      "strength": 1,
+      "coreEvents": [
+        "婚姻",
+        "伯莎放火"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "st_john_rivers",
+      "type": "表兄妹",
+      "description": "圣约翰是简爱的表兄，曾向简爱求婚。",
+      "strength": 6,
+      "coreEvents": [
+        "相认",
+        "求婚"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "helen_burns",
+      "type": "朋友",
+      "description": "简爱在洛伍德最亲密的朋友。",
+      "strength": 9,
+      "coreEvents": [
+        "友谊",
+        "海伦去世"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "mrs_reed",
+      "type": "舅妈与外甥女",
+      "description": "里德太太是简爱的舅妈，但关系恶劣。",
+      "strength": 2,
+      "coreEvents": [
+        "虐待",
+        "临终和解"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "john_reed",
+      "type": "表姐弟",
+      "description": "约翰是简爱的表兄，曾欺负简爱。",
+      "strength": 1,
+      "coreEvents": [
+        "殴打",
+        "简爱反抗"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "eliza_reed",
+      "type": "表姐妹",
+      "description": "伊丽莎是简爱的表姐，关系冷淡。",
+      "strength": 2,
+      "coreEvents": [
+        "无正面互动"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "georgiana_reed",
+      "type": "表姐妹",
+      "description": "乔治安娜是简爱的表姐，关系冷淡。",
+      "strength": 2,
+      "coreEvents": [
+        "争吵"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "bessie_leaven",
+      "type": "主仆",
+      "description": "贝茜是盖茨黑德府的女仆，对简爱友善。",
+      "strength": 6,
+      "coreEvents": [
+        "照顾",
+        "告别"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "miss_temple",
+      "type": "师生",
+      "description": "谭波尔小姐是简爱的老师和榜样。",
+      "strength": 8,
+      "coreEvents": [
+        "辩护",
+        "教导"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "mr_brocklehurst",
+      "type": "师生",
+      "description": "布洛克赫斯特是学校司库，曾羞辱简爱。",
+      "strength": 1,
+      "coreEvents": [
+        "羞辱"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "adele_varens",
+      "type": "师生",
+      "description": "简爱是阿黛勒的家庭教师。",
+      "strength": 7,
+      "coreEvents": [
+        "教学",
+        "关爱"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "alice_fairfax",
+      "type": "同事",
+      "description": "费尔法克斯太太是管家，简爱是家庭教师。",
+      "strength": 7,
+      "coreEvents": [
+        "共事",
+        "交谈"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "diana_rivers",
+      "type": "表姐妹",
+      "description": "黛安娜是简爱的表姐，关系亲密。",
+      "strength": 8,
+      "coreEvents": [
+        "收留",
+        "友谊"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "mary_rivers",
+      "type": "表姐妹",
+      "description": "玛丽是简爱的表姐，关系亲密。",
+      "strength": 8,
+      "coreEvents": [
+        "收留",
+        "友谊"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "john_eyre",
+      "type": "叔侄",
+      "description": "约翰·爱是简爱的叔父，留遗产给简爱。",
+      "strength": 4,
+      "coreEvents": [
+        "遗产继承"
+      ]
+    },
+    {
+      "source": "edward_rochester",
+      "target": "bertha_mason",
+      "type": "夫妻",
+      "description": "罗切斯特与伯莎的婚姻不幸。",
+      "strength": 1,
+      "coreEvents": [
+        "婚姻",
+        "伯莎放火"
+      ]
+    },
+    {
+      "source": "edward_rochester",
+      "target": "richard_mason",
+      "type": "舅兄",
+      "description": "梅森是罗切斯特的妻兄。",
+      "strength": 3,
+      "coreEvents": [
+        "梅森来访",
+        "婚礼揭露"
+      ]
+    },
+    {
+      "source": "edward_rochester",
+      "target": "blanche_ingram",
+      "type": "调情对象",
+      "description": "罗切斯特利用布兰奇让简爱嫉妒。",
+      "strength": 3,
+      "coreEvents": [
+        "派对调情"
+      ]
+    },
+    {
+      "source": "edward_rochester",
+      "target": "adele_varens",
+      "type": "养父女",
+      "description": "罗切斯特是阿黛勒的监护人。",
+      "strength": 5,
+      "coreEvents": [
+        "抚养",
+        "送学"
+      ]
+    },
+    {
+      "source": "edward_rochester",
+      "target": "alice_fairfax",
+      "type": "主仆",
+      "description": "费尔法克斯太太是罗切斯特的管家。",
+      "strength": 6,
+      "coreEvents": [
+        "管理庄园"
+      ]
+    },
+    {
+      "source": "st_john_rivers",
+      "target": "diana_rivers",
+      "type": "兄妹",
+      "description": "圣约翰是黛安娜的哥哥。",
+      "strength": 8,
+      "coreEvents": [
+        "共同生活",
+        "传教"
+      ]
+    },
+    {
+      "source": "st_john_rivers",
+      "target": "mary_rivers",
+      "type": "兄妹",
+      "description": "圣约翰是玛丽的哥哥。",
+      "strength": 8,
+      "coreEvents": [
+        "共同生活",
+        "传教"
+      ]
+    },
+    {
+      "source": "diana_rivers",
+      "target": "mary_rivers",
+      "type": "姐妹",
+      "description": "黛安娜和玛丽是姐妹。",
+      "strength": 9,
+      "coreEvents": [
+        "相依为命"
+      ]
+    },
+    {
+      "source": "helen_burns",
+      "target": "miss_temple",
+      "type": "师生",
+      "description": "海伦是谭波尔小姐的学生。",
+      "strength": 7,
+      "coreEvents": [
+        "教导",
+        "海伦病逝"
+      ]
+    },
+    {
+      "source": "helen_burns",
+      "target": "miss_scatcherd",
+      "type": "师生",
+      "description": "斯卡查德小姐曾惩罚海伦。",
+      "strength": 2,
+      "coreEvents": [
+        "惩罚"
+      ]
+    },
+    {
+      "source": "mrs_reed",
+      "target": "john_reed",
+      "type": "母子",
+      "description": "里德太太溺爱约翰。",
+      "strength": 7,
+      "coreEvents": [
+        "溺爱",
+        "约翰去世"
+      ]
+    },
+    {
+      "source": "mrs_reed",
+      "target": "eliza_reed",
+      "type": "母女",
+      "description": "里德太太与伊丽莎关系一般。",
+      "strength": 5,
+      "coreEvents": [
+        "遗产分配"
+      ]
+    },
+    {
+      "source": "mrs_reed",
+      "target": "georgiana_reed",
+      "type": "母女",
+      "description": "里德太太与乔治安娜关系一般。",
+      "strength": 5,
+      "coreEvents": [
+        "遗产分配"
+      ]
+    },
+    {
+      "source": "eliza_reed",
+      "target": "georgiana_reed",
+      "type": "姐妹",
+      "description": "伊丽莎和乔治安娜姐妹关系冷淡。",
+      "strength": 3,
+      "coreEvents": [
+        "争吵"
+      ]
+    },
+    {
+      "source": "richard_mason",
+      "target": "bertha_mason",
+      "type": "兄妹",
+      "description": "梅森是伯莎的兄弟。",
+      "strength": 5,
+      "coreEvents": [
+        "探望",
+        "揭发"
+      ]
+    },
+    {
+      "source": "blanche_ingram",
+      "target": "lady_ingram",
+      "type": "母女",
+      "description": "布兰奇是英格拉姆夫人的女儿。",
+      "strength": 6,
+      "coreEvents": [
+        "社交"
+      ]
+    },
+    {
+      "source": "blanche_ingram",
+      "target": "colonel_ingram",
+      "type": "兄妹",
+      "description": "布兰奇和上校是兄妹。",
+      "strength": 5,
+      "coreEvents": [
+        "派对"
+      ]
+    },
+    {
+      "source": "adele_varens",
+      "target": "sophie",
+      "type": "主仆",
+      "description": "索菲是阿黛勒的保姆。",
+      "strength": 6,
+      "coreEvents": [
+        "照顾"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "mr_lloyd",
+      "type": "医患",
+      "description": "劳埃德先生曾为简爱看病。",
+      "strength": 3,
+      "coreEvents": [
+        "诊治",
+        "建议上学"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "hannah",
+      "type": "主仆",
+      "description": "汉娜是里弗斯家的女仆，对简爱友好。",
+      "strength": 4,
+      "coreEvents": [
+        "帮助"
+      ]
+    },
+    {
+      "source": "edward_rochester",
+      "target": "mrs_pool",
+      "type": "主仆",
+      "description": "普尔太太负责看守伯莎。",
+      "strength": 5,
+      "coreEvents": [
+        "看守"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "mr_wood",
+      "type": "神职人员与信徒",
+      "description": "伍德牧师为简爱主持婚礼。",
+      "strength": 2,
+      "coreEvents": [
+        "婚礼"
+      ]
+    },
+    {
+      "source": "jane_eyre",
+      "target": "robert_leaven",
+      "type": "主仆",
+      "description": "罗伯特是车夫，贝茜的丈夫。",
+      "strength": 2,
+      "coreEvents": [
+        "贝茜婚姻"
+      ]
+    }
+  ],
+  "keyEvents": [
+    {
+      "title": "简爱反抗约翰·里德",
+      "description": "简爱被约翰殴打，奋起反抗，被关进红房子。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "john_reed",
+        "mrs_reed",
+        "bessie_leaven"
+      ],
+      "chapter": 1
+    },
+    {
+      "title": "简爱被送往洛伍德学校",
+      "description": "里德太太将简爱送到条件恶劣的洛伍德学校。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "mrs_reed",
+        "mr_lloyd",
+        "mr_brocklehurst"
+      ],
+      "chapter": 4
+    },
+    {
+      "title": "简爱与海伦·彭斯成为朋友",
+      "description": "简爱在洛伍德结识海伦，两人成为挚友。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "helen_burns",
+        "miss_temple"
+      ],
+      "chapter": 6
+    },
+    {
+      "title": "海伦·彭斯去世",
+      "description": "海伦因肺病在简爱怀中去世。",
+      "relatedCharacters": [
+        "helen_burns",
+        "jane_eyre",
+        "miss_temple"
+      ],
+      "chapter": 9
+    },
+    {
+      "title": "简爱离开洛伍德",
+      "description": "简爱在洛伍德任教两年后，登广告应聘家庭教师。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "miss_temple"
+      ],
+      "chapter": 10
+    },
+    {
+      "title": "简爱抵达桑菲尔德",
+      "description": "简爱来到桑菲尔德庄园，成为阿黛勒的家庭教师。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "alice_fairfax",
+        "adele_varens"
+      ],
+      "chapter": 11
+    },
+    {
+      "title": "简爱与罗切斯特初次见面",
+      "description": "简爱在路边帮助坠马的罗切斯特，两人初次交谈。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "edward_rochester"
+      ],
+      "chapter": 12
+    },
+    {
+      "title": "罗切斯特向简爱求婚",
+      "description": "罗切斯特在花园中向简爱表白，简爱接受。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "edward_rochester"
+      ],
+      "chapter": 23
+    },
+    {
+      "title": "婚礼中断，疯妻真相揭露",
+      "description": "婚礼上，梅森揭露罗切斯特已有疯妻伯莎。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "edward_rochester",
+        "richard_mason",
+        "bertha_mason",
+        "mr_wood"
+      ],
+      "chapter": 26
+    },
+    {
+      "title": "简爱离开桑菲尔德",
+      "description": "简爱在痛苦中离开桑菲尔德，流浪途中濒临死亡。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "edward_rochester"
+      ],
+      "chapter": 27
+    },
+    {
+      "title": "简爱被里弗斯兄妹收留",
+      "description": "圣约翰、黛安娜和玛丽收留了虚弱的简爱。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "st_john_rivers",
+        "diana_rivers",
+        "mary_rivers",
+        "hannah"
+      ],
+      "chapter": 28
+    },
+    {
+      "title": "简爱继承遗产",
+      "description": "圣约翰发现简爱是他们的表妹，简爱继承叔父遗产并平分。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "st_john_rivers",
+        "diana_rivers",
+        "mary_rivers",
+        "john_eyre"
+      ],
+      "chapter": 33
+    },
+    {
+      "title": "圣约翰向简爱求婚",
+      "description": "圣约翰要求简爱作为妻子同去印度传教，简爱拒绝。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "st_john_rivers"
+      ],
+      "chapter": 35
+    },
+    {
+      "title": "简爱回到罗切斯特身边",
+      "description": "简爱听到罗切斯特的呼唤，回到桑菲尔德，发现罗切斯特失明。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "edward_rochester"
+      ],
+      "chapter": 37
+    },
+    {
+      "title": "简爱与罗切斯特结婚",
+      "description": "简爱与罗切斯特结婚，罗切斯特视力逐渐恢复。",
+      "relatedCharacters": [
+        "jane_eyre",
+        "edward_rochester"
+      ],
+      "chapter": 38
+    }
+  ],
+  "createdAt": "2026-06-01T10:22:38.635Z",
+  "updatedAt": "2026-06-01T10:22:38.635Z"
+}

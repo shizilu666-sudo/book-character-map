@@ -1,0 +1,1264 @@
+{
+  "bookTitle": "三国演义",
+  "summary": "中国古典四大名著之一，描写东汉末年至西晋初年近百年间的历史风云，以魏、蜀、吴三国鼎立为主线，展现了群雄割据、英雄辈出的乱世景象。",
+  "characters": [
+    {
+      "id": "liu_bei",
+      "name": "刘备",
+      "role": "男主角",
+      "description": "蜀汉开国皇帝，字玄德，以仁德著称，与关羽、张飞结义，三顾茅庐请出诸葛亮。",
+      "faction": "蜀汉",
+      "importance": 10,
+      "events": [
+        "桃园三结义",
+        "三顾茅庐",
+        "赤壁之战",
+        "进位汉中王",
+        "夷陵之战"
+      ]
+    },
+    {
+      "id": "guan_yu",
+      "name": "关羽",
+      "role": "主要角色",
+      "description": "字云长，刘备义弟，以忠义和勇武闻名，温酒斩华雄、过五关斩六将，后败走麦城被杀。",
+      "faction": "蜀汉",
+      "importance": 9,
+      "events": [
+        "温酒斩华雄",
+        "过五关斩六将",
+        "单刀赴会",
+        "水淹七军",
+        "败走麦城"
+      ]
+    },
+    {
+      "id": "zhang_fei",
+      "name": "张飞",
+      "role": "主要角色",
+      "description": "字翼德，刘备义弟，勇猛粗暴，在长坂坡据水断桥吓退曹军，后因鞭打部下被刺杀。",
+      "faction": "蜀汉",
+      "importance": 8,
+      "events": [
+        "桃园三结义",
+        "长坂坡断桥",
+        "义释严颜",
+        "瓦口关之战",
+        "被部下刺杀"
+      ]
+    },
+    {
+      "id": "zhu_ge_liang",
+      "name": "诸葛亮",
+      "role": "男主角",
+      "description": "字孔明，蜀汉丞相，智谋超群，辅佐刘备建立蜀汉，北伐中原，鞠躬尽瘁。",
+      "faction": "蜀汉",
+      "importance": 10,
+      "events": [
+        "三顾茅庐",
+        "隆中对",
+        "草船借箭",
+        "空城计",
+        "六出祁山"
+      ]
+    },
+    {
+      "id": "zhao_yun",
+      "name": "赵云",
+      "role": "主要角色",
+      "description": "字子龙，蜀汉名将，长坂坡救阿斗，一身是胆，常胜将军。",
+      "faction": "蜀汉",
+      "importance": 7,
+      "events": [
+        "长坂坡救主",
+        "截江夺阿斗",
+        "汉水之战",
+        "箕谷退兵"
+      ]
+    },
+    {
+      "id": "huang_zhong",
+      "name": "黄忠",
+      "role": "次要角色",
+      "description": "字汉升，蜀汉名将，老当益壮，定军山斩夏侯渊。",
+      "faction": "蜀汉",
+      "importance": 6,
+      "events": [
+        "定军山之战",
+        "夷陵之战"
+      ]
+    },
+    {
+      "id": "wei_yan",
+      "name": "魏延",
+      "role": "次要角色",
+      "description": "字文长，蜀汉将领，有反骨，后因谋反被杀。",
+      "faction": "蜀汉",
+      "importance": 5,
+      "events": [
+        "长沙之战",
+        "子午谷奇谋",
+        "被杨仪所杀"
+      ]
+    },
+    {
+      "id": "jiang_wei",
+      "name": "姜维",
+      "role": "次要角色",
+      "description": "字伯约，诸葛亮弟子，继承北伐事业，最终殉国。",
+      "faction": "蜀汉",
+      "importance": 6,
+      "events": [
+        "天水收姜维",
+        "九伐中原",
+        "假降钟会"
+      ]
+    },
+    {
+      "id": "ma_chao",
+      "name": "马超",
+      "role": "次要角色",
+      "description": "字孟起，西凉锦马超，后归刘备，被封为五虎上将之一。",
+      "faction": "蜀汉",
+      "importance": 5,
+      "events": [
+        "渭南之战",
+        "葭萌关之战"
+      ]
+    },
+    {
+      "id": "pang_tong",
+      "name": "庞统",
+      "role": "次要角色",
+      "description": "字士元，号凤雏，与诸葛亮齐名，辅佐刘备入川，中箭身亡。",
+      "faction": "蜀汉",
+      "importance": 6,
+      "events": [
+        "连环计",
+        "落凤坡之死"
+      ]
+    },
+    {
+      "id": "guan_ping",
+      "name": "关平",
+      "role": "次要角色",
+      "description": "关羽之子，随父镇守荆州，一同被害。",
+      "faction": "蜀汉",
+      "importance": 4,
+      "events": [
+        "荆州之战",
+        "父子遇害"
+      ]
+    },
+    {
+      "id": "liu_chan",
+      "name": "刘禅",
+      "role": "次要角色",
+      "description": "字公嗣，刘备之子，蜀汉后主，昏庸无能，投降魏国。",
+      "faction": "蜀汉",
+      "importance": 4,
+      "events": [
+        "继位为帝",
+        "乐不思蜀"
+      ]
+    },
+    {
+      "id": "cao_cao",
+      "name": "曹操",
+      "role": "反派主角",
+      "description": "字孟德，魏武帝，政治家、军事家、文学家，挟天子以令诸侯，统一北方。",
+      "faction": "魏国",
+      "importance": 10,
+      "events": [
+        "官渡之战",
+        "赤壁之战",
+        "杀吕伯奢",
+        "煮酒论英雄",
+        "华容道"
+      ]
+    },
+    {
+      "id": "cao_pi",
+      "name": "曹丕",
+      "role": "次要角色",
+      "description": "字子桓，曹操之子，逼汉献帝禅让，建立魏国。",
+      "faction": "魏国",
+      "importance": 6,
+      "events": [
+        "篡汉称帝",
+        "七步诗"
+      ]
+    },
+    {
+      "id": "xun_yu",
+      "name": "荀彧",
+      "role": "次要角色",
+      "description": "字文若，曹操首席谋士，因反对称王被逼死。",
+      "faction": "魏国",
+      "importance": 7,
+      "events": [
+        "官渡之战",
+        "反对称王"
+      ]
+    },
+    {
+      "id": "guo_jia",
+      "name": "郭嘉",
+      "role": "次要角色",
+      "description": "字奉孝，曹操谋士，英年早逝，遗计定辽东。",
+      "faction": "魏国",
+      "importance": 7,
+      "events": [
+        "官渡之战",
+        "遗计定辽东"
+      ]
+    },
+    {
+      "id": "si_ma_yi",
+      "name": "司马懿",
+      "role": "反派",
+      "description": "字仲达，魏国名将，隐忍多谋，发动高平陵之变，奠定晋朝基础。",
+      "faction": "魏国",
+      "importance": 9,
+      "events": [
+        "街亭之战",
+        "空城计",
+        "高平陵之变"
+      ]
+    },
+    {
+      "id": "xia_hou_dun",
+      "name": "夏侯惇",
+      "role": "次要角色",
+      "description": "字元让，曹操族弟，独目将军，勇猛善战。",
+      "faction": "魏国",
+      "importance": 5,
+      "events": [
+        "拔矢啖睛",
+        "博望坡之战"
+      ]
+    },
+    {
+      "id": "zhang_liao",
+      "name": "张辽",
+      "role": "次要角色",
+      "description": "字文远，魏国名将，逍遥津之战威震江东。",
+      "faction": "魏国",
+      "importance": 6,
+      "events": [
+        "合肥之战",
+        "逍遥津之战"
+      ]
+    },
+    {
+      "id": "xu_chu",
+      "name": "许褚",
+      "role": "次要角色",
+      "description": "字仲康，曹操护卫，裸衣斗马超，勇力过人。",
+      "faction": "魏国",
+      "importance": 5,
+      "events": [
+        "渭南之战",
+        "裸衣斗马超"
+      ]
+    },
+    {
+      "id": "sun_quan",
+      "name": "孙权",
+      "role": "主要角色",
+      "description": "字仲谋，吴大帝，继承父兄基业，联刘抗曹，鼎足江东。",
+      "faction": "吴国",
+      "importance": 9,
+      "events": [
+        "赤壁之战",
+        "合肥之战",
+        "夷陵之战"
+      ]
+    },
+    {
+      "id": "zhou_yu",
+      "name": "周瑜",
+      "role": "主要角色",
+      "description": "字公瑾，吴国大都督，赤壁之战总指挥，心胸狭窄，被诸葛亮气死。",
+      "faction": "吴国",
+      "importance": 8,
+      "events": [
+        "赤壁之战",
+        "苦肉计",
+        "三气周瑜"
+      ]
+    },
+    {
+      "id": "lu_su",
+      "name": "鲁肃",
+      "role": "次要角色",
+      "description": "字子敬，吴国谋士，主张联刘抗曹，有远见。",
+      "faction": "吴国",
+      "importance": 6,
+      "events": [
+        "赤壁之战",
+        "单刀赴会"
+      ]
+    },
+    {
+      "id": "lv_meng",
+      "name": "吕蒙",
+      "role": "次要角色",
+      "description": "字子明，吴国名将，白衣渡江偷袭荆州，擒杀关羽。",
+      "faction": "吴国",
+      "importance": 6,
+      "events": [
+        "白衣渡江",
+        "荆州之战"
+      ]
+    },
+    {
+      "id": "lu_xun",
+      "name": "陆逊",
+      "role": "次要角色",
+      "description": "字伯言，吴国大都督，夷陵之战火烧连营大败刘备。",
+      "faction": "吴国",
+      "importance": 7,
+      "events": [
+        "夷陵之战",
+        "石亭之战"
+      ]
+    },
+    {
+      "id": "gan_ning",
+      "name": "甘宁",
+      "role": "次要角色",
+      "description": "字兴霸，吴国猛将，百骑劫曹营，勇冠三军。",
+      "faction": "吴国",
+      "importance": 5,
+      "events": [
+        "赤壁之战",
+        "百骑劫营"
+      ]
+    },
+    {
+      "id": "huang_gai",
+      "name": "黄盖",
+      "role": "次要角色",
+      "description": "字公覆，吴国老将，献苦肉计，火烧赤壁。",
+      "faction": "吴国",
+      "importance": 5,
+      "events": [
+        "苦肉计",
+        "赤壁之战"
+      ]
+    },
+    {
+      "id": "sun_jian",
+      "name": "孙坚",
+      "role": "次要角色",
+      "description": "字文台，孙权之父，讨董卓先锋，得传国玉玺。",
+      "faction": "吴国",
+      "importance": 4,
+      "events": [
+        "讨董之战",
+        "得玉玺"
+      ]
+    },
+    {
+      "id": "sun_ce",
+      "name": "孙策",
+      "role": "次要角色",
+      "description": "字伯符，孙坚长子，小霸王，平定江东，后遇刺身亡。",
+      "faction": "吴国",
+      "importance": 5,
+      "events": [
+        "平定江东",
+        "遇刺"
+      ]
+    },
+    {
+      "id": "dong_zhuo",
+      "name": "董卓",
+      "role": "反派",
+      "description": "字仲颖，东汉权臣，废少帝立献帝，残暴不仁，被吕布所杀。",
+      "faction": "东汉",
+      "importance": 6,
+      "events": [
+        "进京乱政",
+        "迁都长安",
+        "被吕布杀"
+      ]
+    },
+    {
+      "id": "lv_bu",
+      "name": "吕布",
+      "role": "反派",
+      "description": "字奉先，三国第一猛将，认丁原、董卓为义父，反复无常，最终被擒杀。",
+      "faction": "群雄",
+      "importance": 7,
+      "events": [
+        "三英战吕布",
+        "辕门射戟",
+        "白门楼殒命"
+      ]
+    },
+    {
+      "id": "yuan_shao",
+      "name": "袁绍",
+      "role": "次要角色",
+      "description": "字本初，四世三公，官渡之战被曹操击败，忧郁而死。",
+      "faction": "群雄",
+      "importance": 5,
+      "events": [
+        "官渡之战",
+        "统一河北"
+      ]
+    },
+    {
+      "id": "han_xian_di",
+      "name": "汉献帝",
+      "role": "次要角色",
+      "description": "刘协，东汉末代皇帝，被曹操挟持，后禅让给曹丕。",
+      "faction": "东汉",
+      "importance": 4,
+      "events": [
+        "衣带诏",
+        "禅让"
+      ]
+    },
+    {
+      "id": "wang_yun",
+      "name": "王允",
+      "role": "次要角色",
+      "description": "东汉司徒，施连环计离间董卓与吕布，后被杀。",
+      "faction": "东汉",
+      "importance": 4,
+      "events": [
+        "连环计",
+        "被李傕杀"
+      ]
+    },
+    {
+      "id": "diao_chan",
+      "name": "貂蝉",
+      "role": "次要角色",
+      "description": "王允义女，中国古代四大美女之一，离间董卓与吕布。",
+      "faction": "东汉",
+      "importance": 4,
+      "events": [
+        "连环计",
+        "离间董卓吕布"
+      ]
+    },
+    {
+      "id": "zhu_ge_jin",
+      "name": "诸葛瑾",
+      "role": "次要角色",
+      "description": "字子瑜，诸葛亮之兄，东吴谋士。",
+      "faction": "吴国",
+      "importance": 3,
+      "events": [
+        "出使蜀汉",
+        "合肥之战"
+      ]
+    },
+    {
+      "id": "zhang_zhao",
+      "name": "张昭",
+      "role": "次要角色",
+      "description": "字子布，东吴重臣，主降派代表。",
+      "faction": "吴国",
+      "importance": 4,
+      "events": [
+        "赤壁之战主降",
+        "劝谏孙权"
+      ]
+    },
+    {
+      "id": "hua_xin",
+      "name": "华歆",
+      "role": "次要角色",
+      "description": "字子鱼，汉末名士，后为魏国司徒，逼汉献帝禅让。",
+      "faction": "魏国",
+      "importance": 3,
+      "events": [
+        "逼宫禅让",
+        "管宁割席"
+      ]
+    },
+    {
+      "id": "guan_lu",
+      "name": "管辂",
+      "role": "次要角色",
+      "description": "字公明，三国著名术士，精通占卜。",
+      "faction": "魏国",
+      "importance": 2,
+      "events": [
+        "卜卦预测",
+        "与曹操论易"
+      ]
+    },
+    {
+      "id": "zuo_ci",
+      "name": "左慈",
+      "role": "次要角色",
+      "description": "字元放，东汉方士，戏弄曹操。",
+      "faction": "东汉",
+      "importance": 2,
+      "events": [
+        "掷杯戏曹操",
+        "遁术"
+      ]
+    },
+    {
+      "id": "yan_liang",
+      "name": "颜良",
+      "role": "次要角色",
+      "description": "袁绍部将，勇冠三军，被关羽斩杀。",
+      "faction": "群雄",
+      "importance": 3,
+      "events": [
+        "白马之战",
+        "被关羽斩"
+      ]
+    },
+    {
+      "id": "wen_chou",
+      "name": "文丑",
+      "role": "次要角色",
+      "description": "袁绍部将，与颜良齐名，被关羽斩杀。",
+      "faction": "群雄",
+      "importance": 3,
+      "events": [
+        "延津之战",
+        "被关羽斩"
+      ]
+    },
+    {
+      "id": "cao_ren",
+      "name": "曹仁",
+      "role": "次要角色",
+      "description": "字子孝，曹操族弟，魏国名将，坚守樊城。",
+      "faction": "魏国",
+      "importance": 5,
+      "events": [
+        "江陵之战",
+        "樊城之战"
+      ]
+    },
+    {
+      "id": "liu_biao",
+      "name": "刘表",
+      "role": "次要角色",
+      "description": "字景升，荆州牧，守成之主，病逝后荆州归曹操。",
+      "faction": "群雄",
+      "importance": 4,
+      "events": [
+        "单骑入荆州",
+        "让荆州"
+      ]
+    },
+    {
+      "id": "liu_qi",
+      "name": "刘琦",
+      "role": "次要角色",
+      "description": "刘表长子，与刘琮争嗣，后投刘备。",
+      "faction": "群雄",
+      "importance": 3,
+      "events": [
+        "上屋抽梯",
+        "守江夏"
+      ]
+    },
+    {
+      "id": "liu_cong",
+      "name": "刘琮",
+      "role": "次要角色",
+      "description": "刘表次子，投降曹操。",
+      "faction": "群雄",
+      "importance": 2,
+      "events": [
+        "举荆州降曹"
+      ]
+    },
+    {
+      "id": "zhang_ji",
+      "name": "张角",
+      "role": "次要角色",
+      "description": "太平道首领，黄巾起义领袖。",
+      "faction": "黄巾",
+      "importance": 3,
+      "events": [
+        "黄巾起义",
+        "病死"
+      ]
+    },
+    {
+      "id": "zhu_jun",
+      "name": "朱儁",
+      "role": "次要角色",
+      "description": "东汉名将，镇压黄巾军。",
+      "faction": "东汉",
+      "importance": 3,
+      "events": [
+        "镇压黄巾",
+        "讨董"
+      ]
+    },
+    {
+      "id": "sun_jian",
+      "name": "孙坚",
+      "role": "次要角色",
+      "description": "字文台，孙权之父，讨董先锋，得传国玉玺。",
+      "faction": "吴国",
+      "importance": 4,
+      "events": [
+        "讨董之战",
+        "得玉玺"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "liu_bei",
+      "target": "guan_yu",
+      "type": "结义兄弟",
+      "description": "桃园三结义，情同手足，誓同生死。",
+      "strength": 10,
+      "events": [
+        "桃园三结义",
+        "荆州之战"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "zhang_fei",
+      "type": "结义兄弟",
+      "description": "桃园三结义，情同手足，誓同生死。",
+      "strength": 10,
+      "events": [
+        "桃园三结义",
+        "长坂坡"
+      ]
+    },
+    {
+      "source": "guan_yu",
+      "target": "zhang_fei",
+      "type": "结义兄弟",
+      "description": "桃园三结义，情同手足。",
+      "strength": 9,
+      "events": [
+        "桃园三结义"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "zhu_ge_liang",
+      "type": "君臣",
+      "description": "三顾茅庐请出诸葛亮，托孤重臣。",
+      "strength": 10,
+      "events": [
+        "三顾茅庐",
+        "白帝城托孤"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "zhao_yun",
+      "type": "君臣",
+      "description": "赵云忠心护主，刘备信任有加。",
+      "strength": 8,
+      "events": [
+        "长坂坡救主",
+        "截江夺阿斗"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "pang_tong",
+      "type": "君臣",
+      "description": "庞统辅佐刘备入川，献计献策。",
+      "strength": 7,
+      "events": [
+        "入川之战",
+        "落凤坡"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "huang_zhong",
+      "type": "君臣",
+      "description": "黄忠老将归刘，立下战功。",
+      "strength": 6,
+      "events": [
+        "定军山之战"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "ma_chao",
+      "type": "君臣",
+      "description": "马超归顺刘备，被封为五虎上将。",
+      "strength": 5,
+      "events": [
+        "葭萌关之战"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "liu_chan",
+      "type": "父子",
+      "description": "刘备是刘禅之父，托孤诸葛亮。",
+      "strength": 8,
+      "events": [
+        "白帝城托孤"
+      ]
+    },
+    {
+      "source": "zhu_ge_liang",
+      "target": "jiang_wei",
+      "type": "师徒",
+      "description": "诸葛亮收姜维为徒，传授兵法。",
+      "strength": 8,
+      "events": [
+        "天水收姜维",
+        "九伐中原"
+      ]
+    },
+    {
+      "source": "zhu_ge_liang",
+      "target": "si_ma_yi",
+      "type": "对手",
+      "description": "两位智谋之士多次交锋，空城计、街亭之战等。",
+      "strength": 9,
+      "events": [
+        "空城计",
+        "街亭之战",
+        "六出祁山"
+      ]
+    },
+    {
+      "source": "guan_yu",
+      "target": "guan_ping",
+      "type": "父子",
+      "description": "关平是关羽之子，一同战死。",
+      "strength": 8,
+      "events": [
+        "荆州之战",
+        "麦城之败"
+      ]
+    },
+    {
+      "source": "cao_cao",
+      "target": "liu_bei",
+      "type": "对手",
+      "description": "煮酒论英雄，一生互为敌手。",
+      "strength": 9,
+      "events": [
+        "煮酒论英雄",
+        "赤壁之战",
+        "汉中争夺战"
+      ]
+    },
+    {
+      "source": "cao_cao",
+      "target": "xun_yu",
+      "type": "君臣",
+      "description": "荀彧是曹操首席谋士，后因反对称王而死。",
+      "strength": 8,
+      "events": [
+        "官渡之战",
+        "反对称王"
+      ]
+    },
+    {
+      "source": "cao_cao",
+      "target": "guo_jia",
+      "type": "君臣",
+      "description": "郭嘉深得曹操信任，早逝令曹操痛惜。",
+      "strength": 9,
+      "events": [
+        "官渡之战",
+        "遗计定辽东"
+      ]
+    },
+    {
+      "source": "cao_cao",
+      "target": "cao_pi",
+      "type": "父子",
+      "description": "曹丕是曹操之子，继承魏王之位。",
+      "strength": 7,
+      "events": [
+        "篡汉称帝"
+      ]
+    },
+    {
+      "source": "cao_cao",
+      "target": "sun_quan",
+      "type": "对手",
+      "description": "赤壁之战曹操败于孙权，后多次交战。",
+      "strength": 8,
+      "events": [
+        "赤壁之战",
+        "合肥之战"
+      ]
+    },
+    {
+      "source": "sun_quan",
+      "target": "zhou_yu",
+      "type": "君臣",
+      "description": "周瑜是孙权的大都督，赤壁之战总指挥。",
+      "strength": 9,
+      "events": [
+        "赤壁之战",
+        "三气周瑜"
+      ]
+    },
+    {
+      "source": "sun_quan",
+      "target": "lu_su",
+      "type": "君臣",
+      "description": "鲁肃主张联刘抗曹，深得孙权信任。",
+      "strength": 7,
+      "events": [
+        "赤壁之战",
+        "单刀赴会"
+      ]
+    },
+    {
+      "source": "sun_quan",
+      "target": "lv_meng",
+      "type": "君臣",
+      "description": "吕蒙白衣渡江夺荆州，孙权赞许。",
+      "strength": 7,
+      "events": [
+        "白衣渡江",
+        "荆州之战"
+      ]
+    },
+    {
+      "source": "sun_quan",
+      "target": "lu_xun",
+      "type": "君臣",
+      "description": "陆逊在夷陵之战中大败刘备，拜为大都督。",
+      "strength": 8,
+      "events": [
+        "夷陵之战",
+        "石亭之战"
+      ]
+    },
+    {
+      "source": "zhou_yu",
+      "target": "zhu_ge_liang",
+      "type": "对手",
+      "description": "周瑜嫉妒诸葛亮才能，多次设计陷害。",
+      "strength": 8,
+      "events": [
+        "草船借箭",
+        "三气周瑜"
+      ]
+    },
+    {
+      "source": "zhou_yu",
+      "target": "huang_gai",
+      "type": "上下级",
+      "description": "黄盖献苦肉计，周瑜执行。",
+      "strength": 7,
+      "events": [
+        "苦肉计",
+        "赤壁之战"
+      ]
+    },
+    {
+      "source": "dong_zhuo",
+      "target": "lv_bu",
+      "type": "义父子",
+      "description": "董卓认吕布为义子，后吕布杀董卓。",
+      "strength": 6,
+      "events": [
+        "连环计",
+        "诛董卓"
+      ]
+    },
+    {
+      "source": "wang_yun",
+      "target": "diao_chan",
+      "type": "义父女",
+      "description": "王允利用貂蝉施连环计。",
+      "strength": 7,
+      "events": [
+        "连环计"
+      ]
+    },
+    {
+      "source": "lv_bu",
+      "target": "diao_chan",
+      "type": "恋人",
+      "description": "吕布与貂蝉相爱，吕布因貂蝉杀董卓。",
+      "strength": 8,
+      "events": [
+        "连环计",
+        "诛董卓"
+      ]
+    },
+    {
+      "source": "yuan_shao",
+      "target": "cao_cao",
+      "type": "对手",
+      "description": "官渡之战袁绍败于曹操。",
+      "strength": 8,
+      "events": [
+        "官渡之战"
+      ]
+    },
+    {
+      "source": "sun_ce",
+      "target": "zhou_yu",
+      "type": "结义兄弟",
+      "description": "孙策与周瑜情同手足，共谋江东。",
+      "strength": 9,
+      "events": [
+        "平定江东"
+      ]
+    },
+    {
+      "source": "sun_jian",
+      "target": "sun_ce",
+      "type": "父子",
+      "description": "孙坚是孙策之父。",
+      "strength": 7,
+      "events": [
+        "讨董之战"
+      ]
+    },
+    {
+      "source": "sun_ce",
+      "target": "sun_quan",
+      "type": "兄弟",
+      "description": "孙策临终将江东托付给孙权。",
+      "strength": 8,
+      "events": [
+        "孙策托孤"
+      ]
+    },
+    {
+      "source": "zhu_ge_liang",
+      "target": "zhu_ge_jin",
+      "type": "兄弟",
+      "description": "诸葛亮与诸葛瑾是亲兄弟，各事其主。",
+      "strength": 6,
+      "events": [
+        "出使东吴"
+      ]
+    },
+    {
+      "source": "guan_yu",
+      "target": "lu_su",
+      "type": "对手",
+      "description": "单刀赴会时关羽与鲁肃对峙。",
+      "strength": 5,
+      "events": [
+        "单刀赴会"
+      ]
+    },
+    {
+      "source": "guan_yu",
+      "target": "lv_meng",
+      "type": "敌人",
+      "description": "吕蒙白衣渡江偷袭荆州，关羽败亡。",
+      "strength": 9,
+      "events": [
+        "白衣渡江",
+        "荆州之战"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "lu_xun",
+      "type": "敌人",
+      "description": "夷陵之战陆逊大败刘备。",
+      "strength": 8,
+      "events": [
+        "夷陵之战"
+      ]
+    },
+    {
+      "source": "cao_cao",
+      "target": "han_xian_di",
+      "type": "君臣",
+      "description": "曹操挟天子以令诸侯，汉献帝受制于曹操。",
+      "strength": 7,
+      "events": [
+        "衣带诏",
+        "迁都许昌"
+      ]
+    },
+    {
+      "source": "cao_pi",
+      "target": "han_xian_di",
+      "type": "篡位",
+      "description": "曹丕逼汉献帝禅让，建立魏国。",
+      "strength": 8,
+      "events": [
+        "禅让"
+      ]
+    },
+    {
+      "source": "zhang_liao",
+      "target": "sun_quan",
+      "type": "对手",
+      "description": "逍遥津之战张辽威震孙权。",
+      "strength": 7,
+      "events": [
+        "逍遥津之战"
+      ]
+    },
+    {
+      "source": "xu_chu",
+      "target": "ma_chao",
+      "type": "对手",
+      "description": "裸衣斗马超，不分胜负。",
+      "strength": 7,
+      "events": [
+        "渭南之战"
+      ]
+    },
+    {
+      "source": "cao_cao",
+      "target": "liu_biao",
+      "type": "对手",
+      "description": "曹操征荆州，刘表病逝。",
+      "strength": 5,
+      "events": [
+        "荆州之战"
+      ]
+    },
+    {
+      "source": "liu_biao",
+      "target": "liu_qi",
+      "type": "父子",
+      "description": "刘表长子刘琦。",
+      "strength": 6,
+      "events": [
+        "上屋抽梯"
+      ]
+    },
+    {
+      "source": "liu_biao",
+      "target": "liu_cong",
+      "type": "父子",
+      "description": "刘表次子刘琮投降曹操。",
+      "strength": 5,
+      "events": [
+        "举荆州降曹"
+      ]
+    },
+    {
+      "source": "yan_liang",
+      "target": "guan_yu",
+      "type": "敌人",
+      "description": "白马之战关羽斩颜良。",
+      "strength": 7,
+      "events": [
+        "白马之战"
+      ]
+    },
+    {
+      "source": "wen_chou",
+      "target": "guan_yu",
+      "type": "敌人",
+      "description": "延津之战关羽斩文丑。",
+      "strength": 7,
+      "events": [
+        "延津之战"
+      ]
+    },
+    {
+      "source": "cao_cao",
+      "target": "cao_ren",
+      "type": "族兄弟",
+      "description": "曹仁是曹操族弟，镇守樊城。",
+      "strength": 7,
+      "events": [
+        "樊城之战"
+      ]
+    },
+    {
+      "source": "wei_yan",
+      "target": "zhu_ge_liang",
+      "type": "君臣",
+      "description": "魏延受诸葛亮重用，但被认为有反骨。",
+      "strength": 5,
+      "events": [
+        "子午谷奇谋",
+        "五丈原"
+      ]
+    },
+    {
+      "source": "liu_bei",
+      "target": "sun_quan",
+      "type": "盟友",
+      "description": "孙刘联盟共抗曹操，后因荆州问题破裂。",
+      "strength": 6,
+      "events": [
+        "赤壁之战",
+        "夷陵之战"
+      ]
+    },
+    {
+      "source": "sun_quan",
+      "target": "liu_bei",
+      "type": "盟友",
+      "description": "孙刘联盟，孙权嫁妹给刘备。",
+      "strength": 6,
+      "events": [
+        "赤壁之战",
+        "刘备娶亲"
+      ]
+    },
+    {
+      "source": "guan_yu",
+      "target": "cao_cao",
+      "type": "对手",
+      "description": "关羽与曹操曾为敌，但曹操敬重关羽。",
+      "strength": 7,
+      "events": [
+        "过五关斩六将",
+        "华容道"
+      ]
+    },
+    {
+      "source": "zhao_yun",
+      "target": "cao_cao",
+      "type": "敌人",
+      "description": "长坂坡赵云救阿斗，曹操爱才欲活捉。",
+      "strength": 6,
+      "events": [
+        "长坂坡"
+      ]
+    },
+    {
+      "source": "si_ma_yi",
+      "target": "cao_cao",
+      "type": "君臣",
+      "description": "司马懿为曹操效力，但曹操对其有戒心。",
+      "strength": 6,
+      "events": [
+        "六出祁山",
+        "高平陵之变"
+      ]
+    }
+  ],
+  "keyEvents": [
+    {
+      "title": "桃园三结义",
+      "description": "刘备、关羽、张飞在桃园结为异姓兄弟，誓同生死，开启创业之路。",
+      "relatedCharacters": [
+        "liu_bei",
+        "guan_yu",
+        "zhang_fei"
+      ]
+    },
+    {
+      "title": "官渡之战",
+      "description": "曹操以少胜多击败袁绍，奠定统一北方的基础。",
+      "relatedCharacters": [
+        "cao_cao",
+        "yuan_shao",
+        "xun_yu",
+        "guo_jia"
+      ]
+    },
+    {
+      "title": "赤壁之战",
+      "description": "孙刘联军以火攻大败曹操，奠定三国鼎立格局。",
+      "relatedCharacters": [
+        "zhou_yu",
+        "zhu_ge_liang",
+        "cao_cao",
+        "sun_quan",
+        "huang_gai"
+      ]
+    },
+    {
+      "title": "三顾茅庐",
+      "description": "刘备三次拜访诸葛亮，请其出山辅佐。",
+      "relatedCharacters": [
+        "liu_bei",
+        "zhu_ge_liang"
+      ]
+    },
+    {
+      "title": "连环计",
+      "description": "王允利用貂蝉离间董卓与吕布，最终吕布杀董卓。",
+      "relatedCharacters": [
+        "wang_yun",
+        "diao_chan",
+        "dong_zhuo",
+        "lv_bu"
+      ]
+    },
+    {
+      "title": "白衣渡江",
+      "description": "吕蒙伪装商船偷袭荆州，关羽败走麦城。",
+      "relatedCharacters": [
+        "lv_meng",
+        "guan_yu",
+        "guan_ping"
+      ]
+    },
+    {
+      "title": "夷陵之战",
+      "description": "刘备为关羽报仇伐吴，陆逊火烧连营，刘备大败。",
+      "relatedCharacters": [
+        "liu_bei",
+        "lu_xun",
+        "sun_quan",
+        "huang_zhong"
+      ]
+    },
+    {
+      "title": "空城计",
+      "description": "诸葛亮在街亭失守后，用空城计吓退司马懿大军。",
+      "relatedCharacters": [
+        "zhu_ge_liang",
+        "si_ma_yi"
+      ]
+    },
+    {
+      "title": "煮酒论英雄",
+      "description": "曹操与刘备青梅煮酒，论天下英雄，试探刘备。",
+      "relatedCharacters": [
+        "cao_cao",
+        "liu_bei"
+      ]
+    },
+    {
+      "title": "白帝城托孤",
+      "description": "刘备在夷陵战败后病逝于白帝城，将刘禅托付给诸葛亮。",
+      "relatedCharacters": [
+        "liu_bei",
+        "zhu_ge_liang",
+        "liu_chan"
+      ]
+    },
+    {
+      "title": "高平陵之变",
+      "description": "司马懿发动政变，诛杀曹爽，掌控魏国大权。",
+      "relatedCharacters": [
+        "si_ma_yi"
+      ]
+    },
+    {
+      "title": "七擒孟获",
+      "description": "诸葛亮南征，七次擒获孟获又释放，使其心服归降。",
+      "relatedCharacters": [
+        "zhu_ge_liang"
+      ]
+    },
+    {
+      "title": "单刀赴会",
+      "description": "关羽只带单刀赴鲁肃之约，据理力争荆州归属。",
+      "relatedCharacters": [
+        "guan_yu",
+        "lu_su"
+      ]
+    }
+  ]
+}

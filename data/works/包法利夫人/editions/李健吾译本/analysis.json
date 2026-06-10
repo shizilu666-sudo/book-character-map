@@ -1,0 +1,989 @@
+{
+  "bookTitle": "包法利夫人",
+  "summary": "小说讲述农家女爱玛·包法利因不满平庸婚姻生活，追求浪漫爱情而陷入债务和情感危机，最终服毒自尽的悲剧故事。",
+  "characters": [
+    {
+      "id": "emma_bovary",
+      "name": "爱玛·包法利",
+      "role": "女主角",
+      "description": "农家女，嫁与乡村医生夏尔，因不满平庸生活而追求浪漫，先后与罗多夫、莱昂偷情，最终债台高筑服毒自尽。",
+      "faction": "包法利家",
+      "importance": 10,
+      "events": [
+        "与夏尔结婚",
+        "与罗多夫偷情",
+        "与莱昂偷情",
+        "服毒自杀"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "charles_bovary",
+      "name": "夏尔·包法利",
+      "role": "男主角",
+      "description": "乡村医生，爱玛的丈夫，性格平庸懦弱，深爱爱玛却不知其内心痛苦，最终因爱玛之死而崩溃。",
+      "faction": "包法利家",
+      "importance": 9,
+      "events": [
+        "与爱玛结婚",
+        "为伊波利特做手术失败",
+        "发现爱玛与罗多夫的信",
+        "爱玛死后去世"
+      ],
+      "chapters": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "rodolphe_boulanger",
+      "name": "罗多夫·布朗热",
+      "role": "爱玛的情人",
+      "description": "地主，情场老手，引诱爱玛成为其情妇，但最终抛弃她，导致爱玛精神崩溃。",
+      "faction": "地主阶级",
+      "importance": 8,
+      "events": [
+        "在农业展览会上引诱爱玛",
+        "写信抛弃爱玛",
+        "与爱玛重逢时冷漠"
+      ],
+      "chapters": [
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27
+      ]
+    },
+    {
+      "id": "leon_dupuis",
+      "name": "莱昂·迪普伊",
+      "role": "爱玛的情人",
+      "description": "律师见习生，曾与爱玛互生好感但未表白，后在外地重逢并成为情人，最终厌倦爱玛。",
+      "faction": "资产阶级",
+      "importance": 8,
+      "events": [
+        "在永镇与爱玛相识",
+        "在鲁昂与爱玛重逢并偷情",
+        "与爱玛分手"
+      ],
+      "chapters": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27
+      ]
+    },
+    {
+      "id": "monsieur_homais",
+      "name": "奥梅先生",
+      "role": "药剂师",
+      "description": "永镇药剂师，自诩科学进步，实则虚荣自私，常与神甫争论，最终获得荣誉勋章。",
+      "faction": "资产阶级",
+      "importance": 7,
+      "events": [
+        "与布尔尼贤神甫争论",
+        "怂恿夏尔为伊波利特手术",
+        "获得荣誉勋章"
+      ],
+      "chapters": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "pere_rouault",
+      "name": "卢奥老爹",
+      "role": "爱玛的父亲",
+      "description": "农民，爱玛的父亲，将爱玛嫁给夏尔，后因爱玛去世而悲痛。",
+      "faction": "农民",
+      "importance": 5,
+      "events": [
+        "将爱玛嫁给夏尔",
+        "参加爱玛的葬礼"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        29
+      ]
+    },
+    {
+      "id": "madame_bovary_senior",
+      "name": "包法利老夫人",
+      "role": "夏尔的母亲",
+      "description": "夏尔的母亲，对爱玛不满，常与爱玛发生冲突。",
+      "faction": "包法利家",
+      "importance": 4,
+      "events": [
+        "与爱玛争吵",
+        "夏尔死后去世"
+      ],
+      "chapters": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "monsieur_bovary_senior",
+      "name": "包法利老先生",
+      "role": "夏尔的父亲",
+      "description": "夏尔的父亲，曾为军医，后去世。",
+      "faction": "包法利家",
+      "importance": 3,
+      "events": [
+        "夏尔父母关系不和",
+        "去世"
+      ],
+      "chapters": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "justin",
+      "name": "朱斯坦",
+      "role": "奥梅的学徒",
+      "description": "药剂师奥梅的学徒，暗恋爱玛，曾为爱玛提供砒霜。",
+      "faction": "资产阶级",
+      "importance": 4,
+      "events": [
+        "为爱玛提供砒霜",
+        "被奥梅责骂"
+      ],
+      "chapters": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "felicite",
+      "name": "费莉西泰",
+      "role": "包法利家的女仆",
+      "description": "包法利家的女仆，忠诚但愚钝。",
+      "faction": "仆人",
+      "importance": 3,
+      "events": [
+        "照顾爱玛",
+        "爱玛死后离开"
+      ],
+      "chapters": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "lheureux",
+      "name": "勒合",
+      "role": "商人",
+      "description": "永镇商人，向爱玛提供奢侈品并放高利贷，导致爱玛债台高筑。",
+      "faction": "资产阶级",
+      "importance": 6,
+      "events": [
+        "向爱玛推销商品",
+        "逼迫爱玛还债"
+      ],
+      "chapters": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "guillaumin",
+      "name": "吉约曼先生",
+      "role": "公证人",
+      "description": "永镇公证人，曾试图占爱玛便宜但未成功。",
+      "faction": "资产阶级",
+      "importance": 3,
+      "events": [
+        "爱玛向他求助",
+        "拒绝帮助爱玛"
+      ],
+      "chapters": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "canon_bournisien",
+      "name": "布尔尼贤神甫",
+      "role": "神甫",
+      "description": "永镇神甫，与奥梅常争论宗教与科学，为爱玛做临终仪式。",
+      "faction": "教会",
+      "importance": 4,
+      "events": [
+        "与奥梅争论",
+        "为爱玛做临终圣事"
+      ],
+      "chapters": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "hippolyte",
+      "name": "伊波利特",
+      "role": "马夫",
+      "description": "永镇马夫，因夏尔手术失败而截肢。",
+      "faction": "平民",
+      "importance": 3,
+      "events": [
+        "接受夏尔手术",
+        "手术失败截肢"
+      ],
+      "chapters": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "madame_lefrancois",
+      "name": "勒弗朗索瓦夫人",
+      "role": "旅馆老板娘",
+      "description": "永镇金狮旅馆的老板娘。",
+      "faction": "资产阶级",
+      "importance": 2,
+      "events": [
+        "接待包法利夫妇",
+        "与奥梅交谈"
+      ],
+      "chapters": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "theodore",
+      "name": "泰奥多尔",
+      "role": "卢奥家的雇工",
+      "description": "卢奥家的雇工，曾追求爱玛但未成功。",
+      "faction": "农民",
+      "importance": 2,
+      "events": [
+        "追求爱玛",
+        "被爱玛拒绝"
+      ],
+      "chapters": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "berthe_bovary",
+      "name": "贝尔特·包法利",
+      "role": "爱玛和夏尔的女儿",
+      "description": "爱玛和夏尔的女儿，爱玛对她漠不关心，最终被送进工厂。",
+      "faction": "包法利家",
+      "importance": 3,
+      "events": [
+        "出生",
+        "被送进工厂"
+      ],
+      "chapters": [
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "madame_dupuis",
+      "name": "杜普伊夫人",
+      "role": "莱昂的母亲",
+      "description": "莱昂的母亲，对莱昂与爱玛的关系有所察觉。",
+      "faction": "资产阶级",
+      "importance": 2,
+      "events": [
+        "写信给莱昂",
+        "与莱昂交谈"
+      ],
+      "chapters": [
+        15,
+        17
+      ]
+    },
+    {
+      "id": "arthemise",
+      "name": "阿尔泰米斯",
+      "role": "女仆",
+      "description": "永镇的女仆，偶尔出现。",
+      "faction": "仆人",
+      "importance": 1,
+      "events": [
+        "在旅馆工作",
+        "与费莉西泰交谈"
+      ],
+      "chapters": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "viscount",
+      "name": "子爵",
+      "role": "贵族",
+      "description": "在沃比萨舞会上与爱玛跳舞的贵族，爱玛对其产生幻想。",
+      "faction": "贵族",
+      "importance": 3,
+      "events": [
+        "与爱玛跳舞",
+        "爱玛对其念念不忘"
+      ],
+      "chapters": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "marquis_dandervilliers",
+      "name": "昂代维利耶侯爵",
+      "role": "贵族",
+      "description": "沃比萨舞会的主人，邀请包法利夫妇参加舞会。",
+      "faction": "贵族",
+      "importance": 2,
+      "events": [
+        "举办舞会",
+        "邀请包法利夫妇"
+      ],
+      "chapters": [
+        3
+      ]
+    },
+    {
+      "id": "madame_tuvache",
+      "name": "杜瓦施夫人",
+      "role": "镇长夫人",
+      "description": "永镇镇长夫人，与爱玛有过交往。",
+      "faction": "资产阶级",
+      "importance": 2,
+      "events": [
+        "与爱玛交谈",
+        "参加农业展览会"
+      ],
+      "chapters": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "monsieur_tuvache",
+      "name": "杜瓦施先生",
+      "role": "镇长",
+      "description": "永镇镇长，主持农业展览会。",
+      "faction": "资产阶级",
+      "importance": 2,
+      "events": [
+        "主持农业展览会",
+        "与奥梅交谈"
+      ],
+      "chapters": [
+        9
+      ]
+    },
+    {
+      "id": "madame_carolin",
+      "name": "卡罗琳夫人",
+      "role": "贵族",
+      "description": "沃比萨舞会上的贵妇。",
+      "faction": "贵族",
+      "importance": 1,
+      "events": [
+        "参加舞会",
+        "与爱玛交谈"
+      ],
+      "chapters": [
+        3
+      ]
+    },
+    {
+      "id": "laguigne",
+      "name": "拉纪涅",
+      "role": "马车夫",
+      "description": "永镇马车夫，曾为爱玛驾车。",
+      "faction": "平民",
+      "importance": 1,
+      "events": [
+        "为爱玛驾车",
+        "与爱玛交谈"
+      ],
+      "chapters": [
+        5,
+        7
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "emma_bovary",
+      "target": "charles_bovary",
+      "type": "夫妻",
+      "description": "爱玛与夏尔结婚，但爱玛不满婚姻生活，最终背叛。",
+      "strength": 3,
+      "events": [
+        "结婚",
+        "爱玛出轨"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "rodolphe_boulanger",
+      "type": "情人",
+      "description": "爱玛与罗多夫偷情，罗多夫最终抛弃她。",
+      "strength": 8,
+      "events": [
+        "农业展览会引诱",
+        "罗多夫写信抛弃"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "leon_dupuis",
+      "type": "情人",
+      "description": "爱玛与莱昂在鲁昂重逢后成为情人，后莱昂厌倦。",
+      "strength": 7,
+      "events": [
+        "在鲁昂重逢偷情",
+        "莱昂厌倦"
+      ]
+    },
+    {
+      "source": "charles_bovary",
+      "target": "rodolphe_boulanger",
+      "type": "敌人",
+      "description": "夏尔不知罗多夫是爱玛情人，但罗多夫间接导致爱玛痛苦。",
+      "strength": 2,
+      "events": [
+        "夏尔发现罗多夫的信"
+      ]
+    },
+    {
+      "source": "charles_bovary",
+      "target": "leon_dupuis",
+      "type": "朋友",
+      "description": "夏尔曾与莱昂友好，但不知其与爱玛的关系。",
+      "strength": 4,
+      "events": [
+        "莱昂在永镇时与夏尔交往"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "lheureux",
+      "type": "债务关系",
+      "description": "勒合向爱玛提供商品和贷款，导致爱玛债台高筑。",
+      "strength": 9,
+      "events": [
+        "推销商品",
+        "逼债"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "justin",
+      "type": "主仆",
+      "description": "朱斯坦是奥梅学徒，暗恋爱玛，为她提供砒霜。",
+      "strength": 5,
+      "events": [
+        "提供砒霜"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "berthe_bovary",
+      "type": "母女",
+      "description": "爱玛对女儿贝尔特漠不关心，母女关系冷淡。",
+      "strength": 2,
+      "events": [
+        "贝尔特出生",
+        "爱玛忽视女儿"
+      ]
+    },
+    {
+      "source": "charles_bovary",
+      "target": "berthe_bovary",
+      "type": "父女",
+      "description": "夏尔疼爱女儿，但爱玛死后贝尔特被送进工厂。",
+      "strength": 7,
+      "events": [
+        "夏尔照顾女儿",
+        "贝尔特被送进工厂"
+      ]
+    },
+    {
+      "source": "charles_bovary",
+      "target": "madame_bovary_senior",
+      "type": "母子",
+      "description": "夏尔与母亲关系密切，但母亲对爱玛不满。",
+      "strength": 6,
+      "events": [
+        "母亲干涉婚姻",
+        "母亲去世"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "madame_bovary_senior",
+      "type": "婆媳",
+      "description": "婆媳关系紧张，经常争吵。",
+      "strength": 2,
+      "events": [
+        "争吵"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "pere_rouault",
+      "type": "父女",
+      "description": "爱玛与父亲关系一般，父亲将她嫁给夏尔。",
+      "strength": 5,
+      "events": [
+        "父亲将她嫁给夏尔",
+        "父亲参加葬礼"
+      ]
+    },
+    {
+      "source": "monsieur_homais",
+      "target": "canon_bournisien",
+      "type": "对手",
+      "description": "奥梅与神甫常就宗教与科学争论。",
+      "strength": 6,
+      "events": [
+        "多次争论"
+      ]
+    },
+    {
+      "source": "monsieur_homais",
+      "target": "justin",
+      "type": "主仆",
+      "description": "奥梅是朱斯坦的雇主，常责骂他。",
+      "strength": 4,
+      "events": [
+        "责骂朱斯坦"
+      ]
+    },
+    {
+      "source": "charles_bovary",
+      "target": "hippolyte",
+      "type": "医患",
+      "description": "夏尔为伊波利特做手术，但失败导致截肢。",
+      "strength": 3,
+      "events": [
+        "手术失败"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "viscount",
+      "type": "单恋",
+      "description": "爱玛对子爵产生浪漫幻想，但子爵未注意她。",
+      "strength": 4,
+      "events": [
+        "舞会上跳舞",
+        "爱玛幻想"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "marquis_dandervilliers",
+      "type": "社交",
+      "description": "侯爵邀请包法利夫妇参加舞会。",
+      "strength": 2,
+      "events": [
+        "举办舞会"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "guillaumin",
+      "type": "求助",
+      "description": "爱玛向公证人吉约曼求助，但被拒绝。",
+      "strength": 2,
+      "events": [
+        "求助被拒"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "felicite",
+      "type": "主仆",
+      "description": "费莉西泰是包法利家女仆，照顾爱玛。",
+      "strength": 3,
+      "events": [
+        "照顾爱玛"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "madame_lefrancois",
+      "type": "邻里",
+      "description": "爱玛与旅馆老板娘有交往。",
+      "strength": 2,
+      "events": [
+        "在旅馆居住"
+      ]
+    },
+    {
+      "source": "charles_bovary",
+      "target": "monsieur_homais",
+      "type": "朋友",
+      "description": "夏尔与奥梅是朋友，奥梅常给夏尔建议。",
+      "strength": 5,
+      "events": [
+        "奥梅建议手术"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "theodore",
+      "type": "追求者",
+      "description": "泰奥多尔曾追求爱玛，但被拒绝。",
+      "strength": 2,
+      "events": [
+        "追求爱玛"
+      ]
+    },
+    {
+      "source": "leon_dupuis",
+      "target": "madame_dupuis",
+      "type": "母子",
+      "description": "莱昂与母亲关系密切，母亲关心他的生活。",
+      "strength": 5,
+      "events": [
+        "母亲写信"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "madame_tuvache",
+      "type": "社交",
+      "description": "爱玛与镇长夫人有社交往来。",
+      "strength": 2,
+      "events": [
+        "交谈"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "monsieur_tuvache",
+      "type": "社交",
+      "description": "爱玛与镇长有社交往来。",
+      "strength": 1,
+      "events": [
+        "参加展览会"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "madame_carolin",
+      "type": "社交",
+      "description": "爱玛在舞会上与卡罗琳夫人交谈。",
+      "strength": 1,
+      "events": [
+        "舞会交谈"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "laguigne",
+      "type": "雇佣",
+      "description": "拉纪涅为爱玛驾车。",
+      "strength": 1,
+      "events": [
+        "驾车"
+      ]
+    },
+    {
+      "source": "charles_bovary",
+      "target": "monsieur_bovary_senior",
+      "type": "父子",
+      "description": "夏尔与父亲关系一般，父亲早逝。",
+      "strength": 3,
+      "events": [
+        "父亲去世"
+      ]
+    },
+    {
+      "source": "emma_bovary",
+      "target": "arthemise",
+      "type": "主仆",
+      "description": "阿尔泰米斯是女仆，与爱玛有接触。",
+      "strength": 1,
+      "events": [
+        "在旅馆"
+      ]
+    }
+  ],
+  "keyEvents": [
+    {
+      "title": "爱玛与夏尔结婚",
+      "description": "卢奥老爹将女儿爱玛嫁给乡村医生夏尔·包法利。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "charles_bovary",
+        "pere_rouault"
+      ],
+      "chapter": 1
+    },
+    {
+      "title": "沃比萨舞会",
+      "description": "包法利夫妇受邀参加昂代维利耶侯爵的舞会，爱玛与子爵跳舞，激发了她对上流社会的向往。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "charles_bovary",
+        "viscount",
+        "marquis_dandervilliers"
+      ],
+      "chapter": 3
+    },
+    {
+      "title": "迁居永镇",
+      "description": "夏尔为改善爱玛心情，举家迁往永镇。爱玛在此结识莱昂、奥梅等人。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "charles_bovary",
+        "leon_dupuis",
+        "monsieur_homais"
+      ],
+      "chapter": 5
+    },
+    {
+      "title": "农业展览会",
+      "description": "永镇举办农业展览会，罗多夫在此时引诱爱玛，两人开始偷情。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "rodolphe_boulanger",
+        "monsieur_tuvache"
+      ],
+      "chapter": 9
+    },
+    {
+      "title": "伊波利特手术失败",
+      "description": "夏尔在奥梅怂恿下为马夫伊波利特做手术，结果失败导致截肢。",
+      "relatedCharacters": [
+        "charles_bovary",
+        "hippolyte",
+        "monsieur_homais"
+      ],
+      "chapter": 11
+    },
+    {
+      "title": "罗多夫抛弃爱玛",
+      "description": "罗多夫厌倦爱玛，写信抛弃她，爱玛精神崩溃大病一场。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "rodolphe_boulanger"
+      ],
+      "chapter": 15
+    },
+    {
+      "title": "爱玛与莱昂重逢",
+      "description": "爱玛在鲁昂与莱昂重逢，两人旧情复燃，成为情人。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "leon_dupuis"
+      ],
+      "chapter": 17
+    },
+    {
+      "title": "爱玛债台高筑",
+      "description": "勒合不断向爱玛提供奢侈品和贷款，爱玛欠下巨额债务。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "lheureux"
+      ],
+      "chapter": 23
+    },
+    {
+      "title": "爱玛求助无门",
+      "description": "爱玛为还债向公证人吉约曼、罗多夫等人求助，均遭拒绝。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "guillaumin",
+        "rodolphe_boulanger"
+      ],
+      "chapter": 27
+    },
+    {
+      "title": "爱玛服毒自杀",
+      "description": "爱玛走投无路，从朱斯坦处取得砒霜服毒自尽。",
+      "relatedCharacters": [
+        "emma_bovary",
+        "justin"
+      ],
+      "chapter": 29
+    },
+    {
+      "title": "夏尔之死",
+      "description": "爱玛死后，夏尔悲痛欲绝，不久也去世。",
+      "relatedCharacters": [
+        "charles_bovary"
+      ],
+      "chapter": 29
+    },
+    {
+      "title": "贝尔特被送进工厂",
+      "description": "爱玛和夏尔死后，女儿贝尔特被送进工厂做工。",
+      "relatedCharacters": [
+        "berthe_bovary"
+      ],
+      "chapter": 29
+    }
+  ],
+  "characterNames": {
+    "emma_bovary": "爱玛·包法利",
+    "charles_bovary": "夏尔·包法利",
+    "rodolphe_boulanger": "罗多夫·布朗热",
+    "leon_dupuis": "莱昂·迪普伊",
+    "monsieur_homais": "奥梅先生",
+    "pere_rouault": "卢奥老爹",
+    "madame_bovary_senior": "包法利老夫人",
+    "monsieur_bovary_senior": "包法利老先生",
+    "justin": "朱斯坦",
+    "felicite": "费莉西泰",
+    "lheureux": "勒合",
+    "guillaumin": "吉约曼先生",
+    "canon_bournisien": "布尔尼贤神甫",
+    "hippolyte": "伊波利特",
+    "madame_lefrancois": "勒弗朗索瓦夫人",
+    "theodore": "泰奥多尔",
+    "berthe_bovary": "贝尔特·包法利",
+    "madame_dupuis": "杜普伊夫人",
+    "arthemise": "阿尔泰米斯",
+    "viscount": "子爵",
+    "marquis_dandervilliers": "昂代维利耶侯爵",
+    "madame_tuvache": "杜瓦施夫人",
+    "monsieur_tuvache": "杜瓦施先生",
+    "madame_carolin": "卡罗琳夫人",
+    "laguigne": "拉纪涅"
+  }
+}

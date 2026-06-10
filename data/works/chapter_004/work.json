@@ -1,0 +1,159 @@
+{
+  "id": "chapter_004",
+  "title": "chapter 004",
+  "summary": "苏念与好友周小棠在食堂排队时，注意到林屿独自吃着素菜，内心产生微妙好奇。两人错过糖醋排骨，周小棠抱怨后话题转向学业与生活。苏念默默观察林屿，记录下他的饮食习惯。",
+  "characters": [
+    {
+      "id": "su_nian",
+      "canonicalName": "苏念",
+      "role": "女主角",
+      "description": "安静内敛的女大学生，习惯观察林屿，内心细腻。",
+      "faction": "无",
+      "importance": 10,
+      "coreEvents": [
+        "观察林屿的午餐",
+        "记录观察笔记"
+      ]
+    },
+    {
+      "id": "zhou_xiaotang",
+      "canonicalName": "周小棠",
+      "role": "好友",
+      "description": "活泼外向的女生，苏念的室友兼好友，喜欢八卦和奶茶。",
+      "faction": "学生会外联部",
+      "importance": 7,
+      "coreEvents": [
+        "分享奶茶小道消息",
+        "抱怨论文题目"
+      ]
+    },
+    {
+      "id": "lin_yu",
+      "canonicalName": "林屿",
+      "role": "男主角",
+      "description": "沉默寡言的男生，苏念暗中观察的对象，午餐常吃素菜。",
+      "faction": "无",
+      "importance": 9,
+      "coreEvents": [
+        "独自吃素菜",
+        "被苏念观察"
+      ]
+    },
+    {
+      "id": "da_cai_a_yi",
+      "canonicalName": "打菜阿姨",
+      "role": "食堂员工",
+      "description": "食堂打菜阿姨，友善，提醒学生早点来。",
+      "faction": "食堂",
+      "importance": 2,
+      "coreEvents": [
+        "告知糖醋排骨已售罄",
+        "多给周小棠一勺土豆烧肉"
+      ]
+    },
+    {
+      "id": "lu_xuezhang",
+      "canonicalName": "陆学长",
+      "role": "学长",
+      "description": "学生会外联部学长，曾为社团拉到打印店赞助。",
+      "faction": "学生会外联部",
+      "importance": 3,
+      "coreEvents": [
+        "谈成打印店赞助"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "su_nian",
+      "target": "zhou_xiaotang",
+      "type": "朋友",
+      "description": "苏念和周小棠是好友兼室友，经常一起吃饭聊天。",
+      "strength": 9,
+      "coreEvents": [
+        "一起排队打饭",
+        "讨论奶茶和论文"
+      ]
+    },
+    {
+      "source": "su_nian",
+      "target": "lin_yu",
+      "type": "暗恋",
+      "description": "苏念默默观察林屿，对他有隐秘的兴趣。",
+      "strength": 6,
+      "coreEvents": [
+        "观察林屿的午餐",
+        "记录观察笔记"
+      ]
+    },
+    {
+      "source": "zhou_xiaotang",
+      "target": "lu_xuezhang",
+      "type": "崇拜",
+      "description": "周小棠崇拜陆学长，认为他很厉害。",
+      "strength": 5,
+      "coreEvents": [
+        "提起陆学长拉赞助的事"
+      ]
+    },
+    {
+      "source": "da_cai_a_yi",
+      "target": "zhou_xiaotang",
+      "type": "顾客",
+      "description": "打菜阿姨给周小棠多打菜，关系友善。",
+      "strength": 4,
+      "coreEvents": [
+        "多给一勺土豆烧肉"
+      ]
+    }
+  ],
+  "keyEvents": [
+    {
+      "title": "食堂排队打饭",
+      "description": "苏念和周小棠在食堂排队打糖醋排骨，但轮到她们时已售罄。",
+      "relatedCharacters": [
+        "su_nian",
+        "zhou_xiaotang",
+        "da_cai_a_yi"
+      ],
+      "chapter": 4
+    },
+    {
+      "title": "观察林屿的午餐",
+      "description": "苏念注意到林屿独自吃素菜，内心产生好奇。",
+      "relatedCharacters": [
+        "su_nian",
+        "lin_yu"
+      ],
+      "chapter": 4
+    },
+    {
+      "title": "讨论奶茶新品",
+      "description": "周小棠分享薄荷巧克力碎碎冰奶茶的消息，并邀请苏念下午一起去买。",
+      "relatedCharacters": [
+        "su_nian",
+        "zhou_xiaotang"
+      ],
+      "chapter": 4
+    },
+    {
+      "title": "周小棠抱怨论文",
+      "description": "周小棠抱怨鲁迅小说女性形象论文难写，苏念给出建议。",
+      "relatedCharacters": [
+        "su_nian",
+        "zhou_xiaotang"
+      ],
+      "chapter": 4
+    },
+    {
+      "title": "苏念记录观察笔记",
+      "description": "苏念回到宿舍后，在笔记本上记录下林屿的午餐内容。",
+      "relatedCharacters": [
+        "su_nian"
+      ],
+      "chapter": 4
+    }
+  ],
+  "createdAt": "2026-06-01T15:31:57.340Z",
+  "updatedAt": "2026-06-01T15:31:57.340Z"
+}

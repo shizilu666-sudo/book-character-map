@@ -1,0 +1,500 @@
+{
+  "bookTitle": "三体",
+  "summary": "《三体》是刘慈欣创作的科幻小说，讲述了地球人类文明与三体文明之间的信息交流、生死搏杀及两个文明在宇宙中的兴衰历程。",
+  "characters": [
+    {
+      "id": "ye_wenjie",
+      "name": "叶文洁",
+      "role": "核心人物",
+      "description": "天体物理学家，三体运动的发现者，地球三体组织的统帅。",
+      "faction": "地球三体组织（ETO）",
+      "importance": 10,
+      "events": [
+        "向三体世界发送信息",
+        "建立地球三体组织"
+      ]
+    },
+    {
+      "id": "wang_miao",
+      "name": "汪淼",
+      "role": "男主角",
+      "description": "纳米材料科学家，参与科学边界研究，目睹三体游戏的真相。",
+      "faction": "地球抵抗力量",
+      "importance": 8,
+      "events": [
+        "加入科学边界",
+        "进入三体游戏",
+        "参与古筝行动"
+      ]
+    },
+    {
+      "id": "shi_qiang",
+      "name": "史强",
+      "role": "重要配角",
+      "description": "反恐警察，性格粗犷但机智，多次保护汪淼和罗辑。",
+      "faction": "地球抵抗力量",
+      "importance": 8,
+      "events": [
+        "调查科学边界",
+        "保护罗辑",
+        "参与古筝行动"
+      ]
+    },
+    {
+      "id": "luo_ji",
+      "name": "罗辑",
+      "role": "男主角",
+      "description": "社会学教授，被选为面壁者，发现黑暗森林法则。",
+      "faction": "地球抵抗力量",
+      "importance": 10,
+      "events": [
+        "被选为面壁者",
+        "创立黑暗森林威慑",
+        "成为执剑人"
+      ]
+    },
+    {
+      "id": "zhang_beihai",
+      "name": "章北海",
+      "role": "重要配角",
+      "description": "中国太空军政委，坚定的逃亡主义者。",
+      "faction": "地球抵抗力量",
+      "importance": 9,
+      "events": [
+        "刺杀主张失败主义的科学家",
+        "劫持自然选择号逃亡"
+      ]
+    },
+    {
+      "id": "cheng_xin",
+      "name": "程心",
+      "role": "女主角",
+      "description": "航天工程师，被选为执剑人，后成为人类文明的守护者。",
+      "faction": "地球抵抗力量",
+      "importance": 9,
+      "events": [
+        "被选为执剑人",
+        "放弃威慑导致太阳系被二维化"
+      ]
+    },
+    {
+      "id": "yun_tianming",
+      "name": "云天明",
+      "role": "重要配角",
+      "description": "身患绝症的青年，被程心捐赠大脑，后在三体世界成为传奇。",
+      "faction": "地球抵抗力量",
+      "importance": 8,
+      "events": [
+        "被程心捐赠大脑",
+        "在三体世界讲述童话"
+      ]
+    },
+    {
+      "id": "ai_aa",
+      "name": "艾AA",
+      "role": "配角",
+      "description": "程心的好友，航天工程师，随程心进入光速飞船。",
+      "faction": "地球抵抗力量",
+      "importance": 5,
+      "events": [
+        "与程心一起进入光速飞船",
+        "在647宇宙生活"
+      ]
+    },
+    {
+      "id": "guan_yifan",
+      "name": "关一帆",
+      "role": "配角",
+      "description": "物理学家，在647宇宙与程心相遇。",
+      "faction": "地球抵抗力量",
+      "importance": 5,
+      "events": [
+        "在647宇宙与程心相遇",
+        "解释宇宙归零"
+      ]
+    },
+    {
+      "id": "ding_yi",
+      "name": "丁仪",
+      "role": "配角",
+      "description": "理论物理学家，研究三体问题的科学家。",
+      "faction": "地球抵抗力量",
+      "importance": 6,
+      "events": [
+        "研究三体问题",
+        "参与古筝行动"
+      ]
+    },
+    {
+      "id": "yang_dong",
+      "name": "杨冬",
+      "role": "配角",
+      "description": "叶文洁的女儿，物理学家，因真相自杀。",
+      "faction": "地球抵抗力量",
+      "importance": 5,
+      "events": [
+        "发现母亲与三体世界的联系",
+        "自杀"
+      ]
+    },
+    {
+      "id": "chang_weisi",
+      "name": "常伟思",
+      "role": "配角",
+      "description": "中国太空军司令，面壁计划的重要支持者。",
+      "faction": "地球抵抗力量",
+      "importance": 6,
+      "events": [
+        "指挥古筝行动",
+        "支持面壁计划"
+      ]
+    },
+    {
+      "id": "xi_guang",
+      "name": "希恩斯",
+      "role": "配角",
+      "description": "英国科学家，面壁者之一，研究思想钢印。",
+      "faction": "地球抵抗力量",
+      "importance": 6,
+      "events": [
+        "被选为面壁者",
+        "开发思想钢印"
+      ]
+    },
+    {
+      "id": "lei_diyazhidi",
+      "name": "雷迪亚兹",
+      "role": "配角",
+      "description": "委内瑞拉总统，面壁者之一，计划用核弹威胁三体。",
+      "faction": "地球抵抗力量",
+      "importance": 5,
+      "events": [
+        "被选为面壁者",
+        "制造大量核弹"
+      ]
+    },
+    {
+      "id": "sa_yi",
+      "name": "萨伊",
+      "role": "配角",
+      "description": "联合国秘书长，面壁计划的发起者。",
+      "faction": "地球抵抗力量",
+      "importance": 5,
+      "events": [
+        "发起面壁计划",
+        "支持罗辑"
+      ]
+    },
+    {
+      "id": "zhuang_yan",
+      "name": "庄颜",
+      "role": "配角",
+      "description": "罗辑的梦中情人，后成为他的妻子。",
+      "faction": "地球抵抗力量",
+      "importance": 4,
+      "events": [
+        "与罗辑结婚",
+        "被罗辑送入冬眠"
+      ]
+    },
+    {
+      "id": "zhi_zi",
+      "name": "智子",
+      "role": "重要配角",
+      "description": "三体文明的智子，以日本女性形象出现，监视地球。",
+      "faction": "三体文明",
+      "importance": 9,
+      "events": [
+        "监视地球人类",
+        "与罗辑谈判"
+      ]
+    },
+    {
+      "id": "san_ti_fa_xian_zhe",
+      "name": "三体发现者",
+      "role": "配角",
+      "description": "三体世界的科学家，发现了地球文明的坐标。",
+      "faction": "三体文明",
+      "importance": 4,
+      "events": [
+        "发现地球文明",
+        "发送信息"
+      ]
+    },
+    {
+      "id": "qiang_shui_zhe",
+      "name": "1379号监听员",
+      "role": "配角",
+      "description": "三体世界的监听员，曾回复叶文洁的信息。",
+      "faction": "三体文明",
+      "importance": 4,
+      "events": [
+        "回复叶文洁的信息",
+        "被三体世界处罚"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "ye_wenjie",
+      "target": "yang_dong",
+      "type": "母女",
+      "description": "叶文洁是杨冬的母亲，但杨冬因得知母亲的行为而绝望自杀。",
+      "strength": 5,
+      "events": [
+        "杨冬自杀"
+      ]
+    },
+    {
+      "source": "ye_wenjie",
+      "target": "wang_miao",
+      "type": "合作",
+      "description": "叶文洁引导汪淼接触科学边界，但实为利用。",
+      "strength": 3,
+      "events": [
+        "汪淼加入科学边界"
+      ]
+    },
+    {
+      "source": "wang_miao",
+      "target": "shi_qiang",
+      "type": "朋友",
+      "description": "史强多次保护汪淼，两人成为好友。",
+      "strength": 8,
+      "events": [
+        "古筝行动合作"
+      ]
+    },
+    {
+      "source": "wang_miao",
+      "target": "ding_yi",
+      "type": "朋友",
+      "description": "汪淼与丁仪是同事，共同研究科学问题。",
+      "strength": 5,
+      "events": [
+        "讨论三体问题"
+      ]
+    },
+    {
+      "source": "shi_qiang",
+      "target": "luo_ji",
+      "type": "朋友",
+      "description": "史强受命保护罗辑，两人建立深厚友谊。",
+      "strength": 9,
+      "events": [
+        "保护罗辑"
+      ]
+    },
+    {
+      "source": "luo_ji",
+      "target": "zhuang_yan",
+      "type": "夫妻",
+      "description": "罗辑与庄颜结婚，庄颜是罗辑的灵感来源。",
+      "strength": 9,
+      "events": [
+        "罗辑与庄颜结婚"
+      ]
+    },
+    {
+      "source": "luo_ji",
+      "target": "sa_yi",
+      "type": "合作",
+      "description": "萨伊支持罗辑成为面壁者，并帮助他。",
+      "strength": 6,
+      "events": [
+        "罗辑被选为面壁者"
+      ]
+    },
+    {
+      "source": "luo_ji",
+      "target": "zhi_zi",
+      "type": "对手",
+      "description": "罗辑与智子进行威慑博弈，最终建立黑暗森林威慑。",
+      "strength": 10,
+      "events": [
+        "罗辑与智子谈判"
+      ]
+    },
+    {
+      "source": "zhang_beihai",
+      "target": "chang_weisi",
+      "type": "上下级",
+      "description": "章北海是常伟思的部下，但章北海有自己的计划。",
+      "strength": 5,
+      "events": [
+        "章北海执行任务"
+      ]
+    },
+    {
+      "source": "cheng_xin",
+      "target": "yun_tianming",
+      "type": "朋友",
+      "description": "程心与云天明是大学同学，程心捐赠了云天明的大脑。",
+      "strength": 8,
+      "events": [
+        "程心捐赠云天明的大脑"
+      ]
+    },
+    {
+      "source": "cheng_xin",
+      "target": "ai_aa",
+      "type": "朋友",
+      "description": "艾AA是程心的好友，两人共同经历许多冒险。",
+      "strength": 8,
+      "events": [
+        "一起进入光速飞船"
+      ]
+    },
+    {
+      "source": "cheng_xin",
+      "target": "guan_yifan",
+      "type": "朋友",
+      "description": "程心与关一帆在647宇宙相遇并成为朋友。",
+      "strength": 7,
+      "events": [
+        "在647宇宙相遇"
+      ]
+    },
+    {
+      "source": "cheng_xin",
+      "target": "zhi_zi",
+      "type": "对手",
+      "description": "程心作为执剑人与智子对峙，但因软弱导致威慑失败。",
+      "strength": 8,
+      "events": [
+        "程心放弃威慑"
+      ]
+    },
+    {
+      "source": "yun_tianming",
+      "target": "zhi_zi",
+      "type": "合作",
+      "description": "云天明在三体世界与智子合作，传递重要信息。",
+      "strength": 7,
+      "events": [
+        "云天明讲述童话"
+      ]
+    },
+    {
+      "source": "sa_yi",
+      "target": "lei_diyazhidi",
+      "type": "合作",
+      "description": "萨伊与雷迪亚兹都是面壁计划的参与者。",
+      "strength": 4,
+      "events": [
+        "面壁计划启动"
+      ]
+    },
+    {
+      "source": "sa_yi",
+      "target": "xi_guang",
+      "type": "合作",
+      "description": "萨伊与希恩斯在面壁计划中合作。",
+      "strength": 4,
+      "events": [
+        "希恩斯被选为面壁者"
+      ]
+    },
+    {
+      "source": "ye_wenjie",
+      "target": "san_ti_fa_xian_zhe",
+      "type": "合作",
+      "description": "叶文洁与三体发现者通过信息交流，建立了联系。",
+      "strength": 6,
+      "events": [
+        "叶文洁发送信息"
+      ]
+    },
+    {
+      "source": "ye_wenjie",
+      "target": "qiang_shui_zhe",
+      "type": "合作",
+      "description": "1379号监听员回复了叶文洁的信息，并警告她不要回复。",
+      "strength": 4,
+      "events": [
+        "1379号监听员回复信息"
+      ]
+    },
+    {
+      "source": "zhi_zi",
+      "target": "qiang_shui_zhe",
+      "type": "同族",
+      "description": "智子和1379号监听员都是三体文明成员。",
+      "strength": 3,
+      "events": [
+        "三体文明内部"
+      ]
+    }
+  ],
+  "keyEvents": [
+    {
+      "title": "叶文洁向三体世界发送信息",
+      "description": "叶文洁在红岸基地向宇宙发送信息，暴露地球位置，引发三体文明入侵。",
+      "relatedCharacters": [
+        "ye_wenjie",
+        "qiang_shui_zhe",
+        "san_ti_fa_xian_zhe"
+      ]
+    },
+    {
+      "title": "古筝行动",
+      "description": "地球抵抗力量利用纳米材料切割三体组织船只，获取关键信息。",
+      "relatedCharacters": [
+        "wang_miao",
+        "shi_qiang",
+        "chang_weisi",
+        "ding_yi"
+      ]
+    },
+    {
+      "title": "罗辑成为面壁者",
+      "description": "罗辑被联合国选为面壁者，开始其对抗三体的秘密计划。",
+      "relatedCharacters": [
+        "luo_ji",
+        "sa_yi",
+        "zhuang_yan"
+      ]
+    },
+    {
+      "title": "章北海劫持自然选择号",
+      "description": "章北海劫持自然选择号飞船逃离太阳系，为人类保留火种。",
+      "relatedCharacters": [
+        "zhang_beihai",
+        "chang_weisi"
+      ]
+    },
+    {
+      "title": "程心成为执剑人",
+      "description": "程心接替罗辑成为执剑人，但因犹豫导致威慑失败。",
+      "relatedCharacters": [
+        "cheng_xin",
+        "luo_ji",
+        "zhi_zi"
+      ]
+    },
+    {
+      "title": "云天明在三体世界讲述童话",
+      "description": "云天明通过童话向人类传递三体科技的关键信息。",
+      "relatedCharacters": [
+        "yun_tianming",
+        "zhi_zi",
+        "cheng_xin"
+      ]
+    },
+    {
+      "title": "太阳系二维化",
+      "description": "由于程心的威慑失败，三体文明使用二向箔将太阳系二维化。",
+      "relatedCharacters": [
+        "cheng_xin",
+        "zhi_zi"
+      ]
+    },
+    {
+      "title": "647宇宙的相遇",
+      "description": "程心和关一帆在647宇宙相遇，并了解了宇宙归零的真相。",
+      "relatedCharacters": [
+        "cheng_xin"
+      ]
+    }
+  ]
+}

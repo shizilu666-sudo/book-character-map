@@ -1,0 +1,2645 @@
+{
+  "bookTitle": "飘",
+  "summary": "以美国南北战争为背景，讲述了斯嘉丽·奥哈拉从娇纵的南方庄园小姐成长为坚强女性的故事，穿插与白瑞德、艾希礼的感情纠葛。",
+  "characterNames": {
+    "scarlett_ohara": "郝思嘉",
+    "rhett_butler": "白瑞德",
+    "ashley_wilkes": "卫希礼",
+    "melanie_hamilton": "韩媚兰",
+    "gerald_ohara": "郝嘉乐",
+    "ellen_ohara": "郝爱兰",
+    "mammy": "嬷嬷",
+    "charles_hamilton": "韩查理",
+    "frank_kennedy": "甘扶澜",
+    "suelen_ohara": "郝苏伦",
+    "carreen_ohara": "郝卡琳",
+    "india_wilkes": "卫英弟",
+    "john_wilkes": "卫约翰",
+    "beauty_watling": "华贝儿",
+    "dr_meade": "米德大夫",
+    "mrs_meade": "米德太太",
+    "aunt_pittypat": "白蝶姑妈",
+    "will_benteen": "白威廉",
+    "jonas_wilkerson": "韦乔纳斯",
+    "emmeline_slater": "史爱美",
+    "tony_fontaine": "方东义",
+    "alex_fontaine": "方亚历",
+    "sally_fontaine": "方莎莉",
+    "old_miss_fontaine": "方老太太",
+    "prissy": "百利子",
+    "big_sam": "大祥",
+    "pork": "波克",
+    "dilcey": "蝶儿",
+    "brent_tarleton": "汤布伦",
+    "stuart_tarleton": "汤司徒",
+    "belle_watling": "华贝儿",
+    "captain_jaffery": "贾船长",
+    "johnnie_gallagher": "葛约翰",
+    "bonnie_blue_butler": "白邦妮",
+    "wade_hampton_hamilton": "韩韦德",
+    "ella_lorena_kennedy": "甘挨拉",
+    "mrs_elphinstone": "艾太太",
+    "hugh_elphinstone": "艾休",
+    "renee_picard": "毕勒内",
+    "mrs_merriwether": "梅太太",
+    "mrs_whiting": "怀太太",
+    "grandmother_fontaine": "方祖母"
+  },
+  "characters": [
+    {
+      "id": "scarlett_ohara",
+      "name": "郝思嘉",
+      "role": "女主角",
+      "description": "塔拉庄园的大小姐，任性坚强，为生存不择手段。",
+      "faction": "奥哈拉家族",
+      "importance": 10,
+      "events": [
+        "在十二橡树园舞会上表白艾希礼被拒",
+        "为保住塔拉嫁给弗兰克",
+        "与白瑞德结婚后最终失去他"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61,
+        63
+      ]
+    },
+    {
+      "id": "rhett_butler",
+      "name": "白瑞德",
+      "role": "男主角",
+      "description": "南方贵族中的叛逆者，精明务实，深爱斯嘉丽。",
+      "faction": "巴特勒家族",
+      "importance": 10,
+      "events": [
+        "在十二橡树园舞会上与斯嘉丽相识",
+        "战争期间帮助斯嘉丽",
+        "与斯嘉丽结婚后因失望离开"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "ashley_wilkes",
+      "name": "卫希礼",
+      "role": "斯嘉丽的暗恋对象",
+      "description": "十二橡树园的主人，优雅但软弱，爱梅兰妮。",
+      "faction": "威尔克斯家族",
+      "importance": 8,
+      "events": [
+        "在十二橡树园舞会上拒绝斯嘉丽的表白",
+        "战后经营锯木厂",
+        "与斯嘉丽保持暧昧关系"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "melanie_hamilton",
+      "name": "韩媚兰",
+      "role": "斯嘉丽的情敌与朋友",
+      "description": "艾希礼的妻子，温柔善良，是真正的淑女。",
+      "faction": "汉密尔顿家族",
+      "importance": 8,
+      "events": [
+        "嫁给艾希礼",
+        "在亚特兰大帮助斯嘉丽接生",
+        "病逝前托付斯嘉丽照顾艾希礼"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "gerald_ohara",
+      "name": "郝嘉乐",
+      "role": "斯嘉丽的父亲",
+      "description": "塔拉庄园的主人，爱尔兰移民，性格暴躁但爱家人。",
+      "faction": "奥哈拉家族",
+      "importance": 6,
+      "events": [
+        "购买塔拉庄园",
+        "在斯嘉丽第一次守寡后鼓励她",
+        "去世后塔拉陷入困境"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "ellen_ohara",
+      "name": "郝爱兰",
+      "role": "斯嘉丽的母亲",
+      "description": "法国贵族后裔，温柔贤淑，是斯嘉丽的道德榜样。",
+      "faction": "奥哈拉家族",
+      "importance": 5,
+      "events": [
+        "教育斯嘉丽淑女礼仪",
+        "在战争中因伤寒去世"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "mammy",
+      "name": "嬷嬷",
+      "role": "奥哈拉家的黑人女仆",
+      "description": "忠诚能干，从小照顾斯嘉丽，是家里的权威。",
+      "faction": "奥哈拉家族",
+      "importance": 5,
+      "events": [
+        "照顾斯嘉丽的孩子们",
+        "在塔拉困难时坚持留下"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61,
+        63
+      ]
+    },
+    {
+      "id": "charles_hamilton",
+      "name": "韩查理",
+      "role": "斯嘉丽的第一任丈夫",
+      "description": "梅兰妮的哥哥，腼腆善良，婚后不久死于战争。",
+      "faction": "汉密尔顿家族",
+      "importance": 3,
+      "events": [
+        "与斯嘉丽结婚",
+        "在军营中因肺炎去世"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "frank_kennedy",
+      "name": "甘扶澜",
+      "role": "斯嘉丽的第二任丈夫",
+      "description": "苏艾伦的未婚夫，后娶斯嘉丽，经营店铺。",
+      "faction": "肯尼迪家族",
+      "importance": 4,
+      "events": [
+        "与斯嘉丽结婚",
+        "因参与三K党活动被杀"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "suelen_ohara",
+      "name": "郝苏伦",
+      "role": "斯嘉丽的妹妹",
+      "description": "自私虚荣，嫉妒斯嘉丽。",
+      "faction": "奥哈拉家族",
+      "importance": 3,
+      "events": [
+        "与弗兰克订婚",
+        "因弗兰克娶斯嘉丽而怨恨"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "carreen_ohara",
+      "name": "郝卡琳",
+      "role": "斯嘉丽的妹妹",
+      "description": "温柔虔诚，后成为修女。",
+      "faction": "奥哈拉家族",
+      "importance": 2,
+      "events": [
+        "在战争中失去爱人",
+        "进入修道院"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "india_wilkes",
+      "name": "卫英弟",
+      "role": "艾希礼的妹妹",
+      "description": "刻板保守，厌恶斯嘉丽。",
+      "faction": "威尔克斯家族",
+      "importance": 2,
+      "events": [
+        "在亚特兰大社交圈活动",
+        "与斯嘉丽发生冲突"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "john_wilkes",
+      "name": "卫约翰",
+      "role": "艾希礼的父亲",
+      "description": "十二橡树园的老主人，和蔼可亲。",
+      "faction": "威尔克斯家族",
+      "importance": 2,
+      "events": [
+        "举办十二橡树园舞会",
+        "在战争中去世"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "beauty_watling",
+      "name": "华贝儿",
+      "role": "妓院老板娘",
+      "description": "白瑞德的情妇，精明善良。",
+      "faction": "亚特兰大社交圈",
+      "importance": 3,
+      "events": [
+        "帮助白瑞德传递消息",
+        "捐款给医院"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "dr_meade",
+      "name": "米德大夫",
+      "role": "亚特兰大的医生",
+      "description": "正直热心，为南方军队服务。",
+      "faction": "亚特兰大社交圈",
+      "importance": 3,
+      "events": [
+        "为伤员治疗",
+        "在围城中坚持工作"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "mrs_meade",
+      "name": "米德太太",
+      "role": "米德医生的妻子",
+      "description": "热心肠的南方太太。",
+      "faction": "亚特兰大社交圈",
+      "importance": 2,
+      "events": [
+        "参与战时募捐",
+        "照顾伤员"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "aunt_pittypat",
+      "name": "白蝶姑妈",
+      "role": "梅兰妮的姑妈",
+      "description": "胆小怕事，但心地善良。",
+      "faction": "汉密尔顿家族",
+      "importance": 3,
+      "events": [
+        "在亚特兰大照顾梅兰妮",
+        "与斯嘉丽同住"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "will_benteen",
+      "name": "白威廉",
+      "role": "塔拉庄园的管家",
+      "description": "忠诚可靠，战后帮助斯嘉丽管理塔拉。",
+      "faction": "奥哈拉家族",
+      "importance": 3,
+      "events": [
+        "在塔拉困难时留下",
+        "娶了卡琳"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "jonas_wilkerson",
+      "name": "韦乔纳斯",
+      "role": "奥哈拉家的监工",
+      "description": "贪婪卑鄙，战后企图霸占塔拉。",
+      "faction": "北方人",
+      "importance": 2,
+      "events": [
+        "与埃米琳私奔",
+        "企图购买塔拉"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "emmeline_slater",
+      "name": "史爱美",
+      "role": "邻居家的女孩",
+      "description": "与乔纳斯私奔，名声不佳。",
+      "faction": "平民",
+      "importance": 1,
+      "events": [
+        "与乔纳斯私奔",
+        "成为北方人的情妇"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "tony_fontaine",
+      "name": "方东义",
+      "role": "方丹家的儿子",
+      "description": "冲动勇敢，参加战争。",
+      "faction": "方丹家族",
+      "importance": 2,
+      "events": [
+        "在战争中受伤",
+        "战后回归"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "alex_fontaine",
+      "name": "方亚历",
+      "role": "方丹家的儿子",
+      "description": "托尼的兄弟，同样勇敢。",
+      "faction": "方丹家族",
+      "importance": 2,
+      "events": [
+        "参加战争",
+        "战后经营农场"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "sally_fontaine",
+      "name": "方莎莉",
+      "role": "亚历克斯的妻子",
+      "description": "活泼开朗的南方少妇。",
+      "faction": "方丹家族",
+      "importance": 2,
+      "events": [
+        "与斯嘉丽交谈",
+        "在困难中保持乐观"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "old_miss_fontaine",
+      "name": "方老太太",
+      "role": "方丹家的长辈",
+      "description": "严厉但智慧的老太太。",
+      "faction": "方丹家族",
+      "importance": 2,
+      "events": [
+        "管理方丹家",
+        "给斯嘉丽建议"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "prissy",
+      "name": "百利子",
+      "role": "斯嘉丽的黑人女仆",
+      "description": "懒惰愚蠢，但忠心。",
+      "faction": "奥哈拉家族",
+      "importance": 2,
+      "events": [
+        "在梅兰妮生产时帮倒忙",
+        "跟随斯嘉丽"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "big_sam",
+      "name": "大祥",
+      "role": "塔拉庄园的黑人劳工",
+      "description": "强壮忠诚，帮助斯嘉丽。",
+      "faction": "奥哈拉家族",
+      "importance": 2,
+      "events": [
+        "在塔拉劳动",
+        "保护斯嘉丽"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "pork",
+      "name": "波克",
+      "role": "奥哈拉家的黑人管家",
+      "description": "忠诚可靠，管理家务。",
+      "faction": "奥哈拉家族",
+      "importance": 2,
+      "events": [
+        "在塔拉服务",
+        "战后留下"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "dilcey",
+      "name": "蝶儿",
+      "role": "波克的妻子",
+      "description": "能干的女仆，后成为嬷嬷的帮手。",
+      "faction": "奥哈拉家族",
+      "importance": 2,
+      "events": [
+        "嫁给波克",
+        "在塔拉帮忙"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "brent_tarleton",
+      "name": "汤布伦",
+      "role": "塔尔顿家的双胞胎之一",
+      "description": "热情冲动，追求斯嘉丽。",
+      "faction": "塔尔顿家族",
+      "importance": 2,
+      "events": [
+        "在十二橡树园舞会追求斯嘉丽",
+        "参加战争"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "stuart_tarleton",
+      "name": "汤司徒",
+      "role": "塔尔顿家的双胞胎之一",
+      "description": "与布伦特一样，追求斯嘉丽。",
+      "faction": "塔尔顿家族",
+      "importance": 2,
+      "events": [
+        "与布伦特一起追求斯嘉丽",
+        "参加战争"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "belle_watling",
+      "name": "华贝儿",
+      "role": "妓院老板娘",
+      "description": "白瑞德的情妇，精明善良。",
+      "faction": "亚特兰大社交圈",
+      "importance": 3,
+      "events": [
+        "帮助白瑞德传递消息",
+        "捐款给医院"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "captain_jaffery",
+      "name": "贾船长",
+      "role": "北方军官",
+      "description": "负责管理亚特兰大，与斯嘉丽有交集。",
+      "faction": "北方军队",
+      "importance": 1,
+      "events": [
+        "与斯嘉丽谈判木材生意"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "johnnie_gallagher",
+      "name": "葛约翰",
+      "role": "北方军官",
+      "description": "与斯嘉丽有生意往来。",
+      "faction": "北方军队",
+      "importance": 1,
+      "events": [
+        "与斯嘉丽交易木材"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "bonnie_blue_butler",
+      "name": "白邦妮",
+      "role": "斯嘉丽与白瑞德的女儿",
+      "description": "可爱活泼，深得白瑞德宠爱。",
+      "faction": "巴特勒家族",
+      "importance": 4,
+      "events": [
+        "出生",
+        "骑马摔死"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "wade_hampton_hamilton",
+      "name": "韩韦德",
+      "role": "斯嘉丽与查尔斯的儿子",
+      "description": "胆小敏感，被斯嘉丽忽视。",
+      "faction": "汉密尔顿家族",
+      "importance": 3,
+      "events": [
+        "出生",
+        "被斯嘉丽忽略"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61,
+        63
+      ]
+    },
+    {
+      "id": "ella_lorena_kennedy",
+      "name": "甘挨拉",
+      "role": "斯嘉丽与弗兰克的女儿",
+      "description": "被斯嘉丽忽视的孩子。",
+      "faction": "肯尼迪家族",
+      "importance": 2,
+      "events": [
+        "出生",
+        "被交给嬷嬷照顾"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61,
+        63
+      ]
+    },
+    {
+      "id": "mrs_elphinstone",
+      "name": "艾太太",
+      "role": "亚特兰大社交圈太太",
+      "description": "典型的南方贵妇。",
+      "faction": "亚特兰大社交圈",
+      "importance": 1,
+      "events": [
+        "参与社交活动"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "hugh_elphinstone",
+      "name": "艾休",
+      "role": "艾太太的儿子",
+      "description": "年轻绅士。",
+      "faction": "亚特兰大社交圈",
+      "importance": 1,
+      "events": [
+        "参加舞会"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "renee_picard",
+      "name": "毕勒内",
+      "role": "法国贵族",
+      "description": "斯嘉丽的木材生意伙伴。",
+      "faction": "商人",
+      "importance": 1,
+      "events": [
+        "与斯嘉丽合作木材生意"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "mrs_merriwether",
+      "name": "梅太太",
+      "role": "亚特兰大社交圈太太",
+      "description": "热心但爱嚼舌根。",
+      "faction": "亚特兰大社交圈",
+      "importance": 2,
+      "events": [
+        "参与战时募捐",
+        "议论斯嘉丽"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "mrs_whiting",
+      "name": "怀太太",
+      "role": "亚特兰大社交圈太太",
+      "description": "与梅太太类似。",
+      "faction": "亚特兰大社交圈",
+      "importance": 1,
+      "events": [
+        "参与社交活动"
+      ],
+      "chapters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "grandmother_fontaine",
+      "name": "方祖母",
+      "role": "方丹家的老祖母",
+      "description": "年迈但睿智。",
+      "faction": "方丹家族",
+      "importance": 2,
+      "events": [
+        "给斯嘉丽人生建议",
+        "在战争中失去家人"
+      ],
+      "chapters": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "scarlett_ohara",
+      "target": "rhett_butler",
+      "type": "夫妻",
+      "description": "斯嘉丽与白瑞德结婚，但斯嘉丽一直爱着艾希礼，最终白瑞德离开。",
+      "strength": 8,
+      "events": [
+        "斯嘉丽与白瑞德结婚",
+        "白瑞德离开斯嘉丽"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "ashley_wilkes",
+      "type": "暗恋",
+      "description": "斯嘉丽长期暗恋艾希礼，但艾希礼爱的是梅兰妮。",
+      "strength": 9,
+      "events": [
+        "斯嘉丽在十二橡树园向艾希礼表白被拒",
+        "斯嘉丽一直照顾艾希礼"
+      ]
+    },
+    {
+      "source": "ashley_wilkes",
+      "target": "melanie_hamilton",
+      "type": "夫妻",
+      "description": "艾希礼与梅兰妮结婚，彼此深爱。",
+      "strength": 10,
+      "events": [
+        "艾希礼与梅兰妮结婚",
+        "梅兰妮临终托付艾希礼"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "melanie_hamilton",
+      "type": "朋友",
+      "description": "斯嘉丽起初讨厌梅兰妮，但后来成为朋友，梅兰妮多次帮助斯嘉丽。",
+      "strength": 7,
+      "events": [
+        "梅兰妮在亚特兰大帮助斯嘉丽接生",
+        "梅兰妮为斯嘉丽辩护"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "gerald_ohara",
+      "type": "父女",
+      "description": "杰拉尔德宠爱斯嘉丽，但斯嘉丽常违背他的意愿。",
+      "strength": 7,
+      "events": [
+        "杰拉尔德鼓励守寡的斯嘉丽",
+        "杰拉尔德去世"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "ellen_ohara",
+      "type": "母女",
+      "description": "埃伦是斯嘉丽的道德榜样，斯嘉丽敬爱母亲。",
+      "strength": 8,
+      "events": [
+        "埃伦教育斯嘉丽",
+        "埃伦因伤寒去世"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "mammy",
+      "type": "主仆",
+      "description": "嬷嬷从小照顾斯嘉丽，对斯嘉丽忠诚且严厉。",
+      "strength": 9,
+      "events": [
+        "嬷嬷照顾斯嘉丽的孩子们",
+        "嬷嬷在塔拉困难时留下"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "charles_hamilton",
+      "type": "夫妻",
+      "description": "斯嘉丽为报复艾希礼而嫁给查尔斯，查尔斯不久战死。",
+      "strength": 3,
+      "events": [
+        "斯嘉丽与查尔斯结婚",
+        "查尔斯在军营中去世"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "frank_kennedy",
+      "type": "夫妻",
+      "description": "斯嘉丽为钱嫁给弗兰克，弗兰克后来被杀。",
+      "strength": 4,
+      "events": [
+        "斯嘉丽与弗兰克结婚",
+        "弗兰克因三K党活动被杀"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "suelen_ohara",
+      "type": "姐妹",
+      "description": "斯嘉丽与苏伦关系紧张，苏伦嫉妒斯嘉丽。",
+      "strength": 3,
+      "events": [
+        "苏伦与弗兰克订婚",
+        "斯嘉丽抢走弗兰克"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "carreen_ohara",
+      "type": "姐妹",
+      "description": "斯嘉丽与卡琳关系较好，卡琳温柔顺从。",
+      "strength": 5,
+      "events": [
+        "卡琳进入修道院"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "india_wilkes",
+      "type": "敌人",
+      "description": "英迪亚厌恶斯嘉丽，认为她勾引艾希礼。",
+      "strength": 2,
+      "events": [
+        "英迪亚与斯嘉丽发生冲突"
+      ]
+    },
+    {
+      "source": "rhett_butler",
+      "target": "ashley_wilkes",
+      "type": "对手",
+      "description": "白瑞德看不起艾希礼的软弱，两人关系冷淡。",
+      "strength": 4,
+      "events": [
+        "白瑞德讽刺艾希礼"
+      ]
+    },
+    {
+      "source": "rhett_butler",
+      "target": "melanie_hamilton",
+      "type": "朋友",
+      "description": "白瑞德尊重梅兰妮，两人关系友好。",
+      "strength": 7,
+      "events": [
+        "白瑞德在梅兰妮面前表现绅士"
+      ]
+    },
+    {
+      "source": "rhett_butler",
+      "target": "beauty_watling",
+      "type": "情人",
+      "description": "白瑞德与贝尔是情人关系，贝尔帮助白瑞德。",
+      "strength": 6,
+      "events": [
+        "贝尔为白瑞德传递消息"
+      ]
+    },
+    {
+      "source": "rhett_butler",
+      "target": "bonnie_blue_butler",
+      "type": "父女",
+      "description": "白瑞德极度宠爱女儿邦妮。",
+      "strength": 10,
+      "events": [
+        "邦妮出生",
+        "邦妮骑马摔死"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "bonnie_blue_butler",
+      "type": "母女",
+      "description": "斯嘉丽对邦妮关心不足，更关注事业。",
+      "strength": 5,
+      "events": [
+        "邦妮出生",
+        "邦妮去世"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "wade_hampton_hamilton",
+      "type": "母子",
+      "description": "斯嘉丽忽视韦德，韦德胆小怕事。",
+      "strength": 4,
+      "events": [
+        "韦德出生",
+        "斯嘉丽很少陪伴韦德"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "ella_lorena_kennedy",
+      "type": "母女",
+      "description": "斯嘉丽同样忽视埃拉。",
+      "strength": 3,
+      "events": [
+        "埃拉出生"
+      ]
+    },
+    {
+      "source": "melanie_hamilton",
+      "target": "aunt_pittypat",
+      "type": "姑侄",
+      "description": "佩蒂姑妈照顾梅兰妮，关系亲密。",
+      "strength": 7,
+      "events": [
+        "佩蒂姑妈在亚特兰大照顾梅兰妮"
+      ]
+    },
+    {
+      "source": "gerald_ohara",
+      "target": "ellen_ohara",
+      "type": "夫妻",
+      "description": "杰拉尔德深爱埃伦，埃伦是贤内助。",
+      "strength": 9,
+      "events": [
+        "杰拉尔德购买塔拉",
+        "埃伦去世"
+      ]
+    },
+    {
+      "source": "gerald_ohara",
+      "target": "mammy",
+      "type": "主仆",
+      "description": "嬷嬷在奥哈拉家地位高，杰拉尔德尊重她。",
+      "strength": 6,
+      "events": [
+        "嬷嬷管理家务"
+      ]
+    },
+    {
+      "source": "ashley_wilkes",
+      "target": "india_wilkes",
+      "type": "兄妹",
+      "description": "艾希礼与英迪亚关系良好。",
+      "strength": 6,
+      "events": [
+        "英迪亚维护艾希礼"
+      ]
+    },
+    {
+      "source": "ashley_wilkes",
+      "target": "john_wilkes",
+      "type": "父子",
+      "description": "约翰是艾希礼的父亲，慈爱和蔼。",
+      "strength": 7,
+      "events": [
+        "约翰举办舞会",
+        "约翰去世"
+      ]
+    },
+    {
+      "source": "frank_kennedy",
+      "target": "suelen_ohara",
+      "type": "前未婚夫妻",
+      "description": "弗兰克原本与苏伦订婚，后娶斯嘉丽。",
+      "strength": 3,
+      "events": [
+        "弗兰克与苏伦订婚",
+        "弗兰克娶斯嘉丽"
+      ]
+    },
+    {
+      "source": "will_benteen",
+      "target": "carreen_ohara",
+      "type": "夫妻",
+      "description": "威尔娶了卡琳，两人在塔拉生活。",
+      "strength": 6,
+      "events": [
+        "威尔与卡琳结婚"
+      ]
+    },
+    {
+      "source": "pork",
+      "target": "dilcey",
+      "type": "夫妻",
+      "description": "波克与迪尔茜是夫妻，都在奥哈拉家服务。",
+      "strength": 7,
+      "events": [
+        "波克与迪尔茜结婚"
+      ]
+    },
+    {
+      "source": "brent_tarleton",
+      "target": "stuart_tarleton",
+      "type": "兄弟",
+      "description": "双胞胎兄弟，形影不离。",
+      "strength": 10,
+      "events": [
+        "一起追求斯嘉丽",
+        "一起参加战争"
+      ]
+    },
+    {
+      "source": "tony_fontaine",
+      "target": "alex_fontaine",
+      "type": "兄弟",
+      "description": "方丹家的两兄弟。",
+      "strength": 8,
+      "events": [
+        "一起参加战争"
+      ]
+    },
+    {
+      "source": "dr_meade",
+      "target": "mrs_meade",
+      "type": "夫妻",
+      "description": "米德夫妇是亚特兰大的模范夫妻。",
+      "strength": 8,
+      "events": [
+        "共同参与战时工作"
+      ]
+    },
+    {
+      "source": "mrs_merriwether",
+      "target": "mrs_whiting",
+      "type": "朋友",
+      "description": "两位太太是社交圈好友。",
+      "strength": 5,
+      "events": [
+        "一起议论斯嘉丽"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "prissy",
+      "type": "主仆",
+      "description": "普莉西是斯嘉丽的女仆，但常帮倒忙。",
+      "strength": 3,
+      "events": [
+        "普莉西在梅兰妮生产时表现愚蠢"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "big_sam",
+      "type": "主仆",
+      "description": "大萨姆是塔拉的黑人劳工，忠诚。",
+      "strength": 5,
+      "events": [
+        "大萨姆保护斯嘉丽"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "jonas_wilkerson",
+      "type": "敌人",
+      "description": "乔纳斯企图霸占塔拉，斯嘉丽恨他。",
+      "strength": 2,
+      "events": [
+        "乔纳斯企图购买塔拉"
+      ]
+    },
+    {
+      "source": "rhett_butler",
+      "target": "bonnie_blue_butler",
+      "type": "父女",
+      "description": "白瑞德极度宠爱女儿邦妮。",
+      "strength": 10,
+      "events": [
+        "邦妮出生",
+        "邦妮骑马摔死"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "bonnie_blue_butler",
+      "type": "母女",
+      "description": "斯嘉丽对邦妮关心不足，更关注事业。",
+      "strength": 5,
+      "events": [
+        "邦妮出生",
+        "邦妮去世"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "wade_hampton_hamilton",
+      "type": "母子",
+      "description": "斯嘉丽忽视韦德，韦德胆小怕事。",
+      "strength": 4,
+      "events": [
+        "韦德出生",
+        "斯嘉丽很少陪伴韦德"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "ella_lorena_kennedy",
+      "type": "母女",
+      "description": "斯嘉丽同样忽视埃拉。",
+      "strength": 3,
+      "events": [
+        "埃拉出生"
+      ]
+    },
+    {
+      "source": "melanie_hamilton",
+      "target": "aunt_pittypat",
+      "type": "姑侄",
+      "description": "佩蒂姑妈照顾梅兰妮，关系亲密。",
+      "strength": 7,
+      "events": [
+        "佩蒂姑妈在亚特兰大照顾梅兰妮"
+      ]
+    },
+    {
+      "source": "gerald_ohara",
+      "target": "ellen_ohara",
+      "type": "夫妻",
+      "description": "杰拉尔德深爱埃伦，埃伦是贤内助。",
+      "strength": 9,
+      "events": [
+        "杰拉尔德购买塔拉",
+        "埃伦去世"
+      ]
+    },
+    {
+      "source": "gerald_ohara",
+      "target": "mammy",
+      "type": "主仆",
+      "description": "嬷嬷在奥哈拉家地位高，杰拉尔德尊重她。",
+      "strength": 6,
+      "events": [
+        "嬷嬷管理家务"
+      ]
+    },
+    {
+      "source": "ashley_wilkes",
+      "target": "india_wilkes",
+      "type": "兄妹",
+      "description": "艾希礼与英迪亚关系良好。",
+      "strength": 6,
+      "events": [
+        "英迪亚维护艾希礼"
+      ]
+    },
+    {
+      "source": "ashley_wilkes",
+      "target": "john_wilkes",
+      "type": "父子",
+      "description": "约翰是艾希礼的父亲，慈爱和蔼。",
+      "strength": 7,
+      "events": [
+        "约翰举办舞会",
+        "约翰去世"
+      ]
+    },
+    {
+      "source": "frank_kennedy",
+      "target": "suelen_ohara",
+      "type": "前未婚夫妻",
+      "description": "弗兰克原本与苏伦订婚，后娶斯嘉丽。",
+      "strength": 3,
+      "events": [
+        "弗兰克与苏伦订婚",
+        "弗兰克娶斯嘉丽"
+      ]
+    },
+    {
+      "source": "will_benteen",
+      "target": "carreen_ohara",
+      "type": "夫妻",
+      "description": "威尔娶了卡琳，两人在塔拉生活。",
+      "strength": 6,
+      "events": [
+        "威尔与卡琳结婚"
+      ]
+    },
+    {
+      "source": "pork",
+      "target": "dilcey",
+      "type": "夫妻",
+      "description": "波克与迪尔茜是夫妻，都在奥哈拉家服务。",
+      "strength": 7,
+      "events": [
+        "波克与迪尔茜结婚"
+      ]
+    },
+    {
+      "source": "brent_tarleton",
+      "target": "stuart_tarleton",
+      "type": "兄弟",
+      "description": "双胞胎兄弟，形影不离。",
+      "strength": 10,
+      "events": [
+        "一起追求斯嘉丽",
+        "一起参加战争"
+      ]
+    },
+    {
+      "source": "tony_fontaine",
+      "target": "alex_fontaine",
+      "type": "兄弟",
+      "description": "方丹家的两兄弟。",
+      "strength": 8,
+      "events": [
+        "一起参加战争"
+      ]
+    },
+    {
+      "source": "dr_meade",
+      "target": "mrs_meade",
+      "type": "夫妻",
+      "description": "米德夫妇是亚特兰大的模范夫妻。",
+      "strength": 8,
+      "events": [
+        "共同参与战时工作"
+      ]
+    },
+    {
+      "source": "mrs_merriwether",
+      "target": "mrs_whiting",
+      "type": "朋友",
+      "description": "两位太太是社交圈好友。",
+      "strength": 5,
+      "events": [
+        "一起议论斯嘉丽"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "prissy",
+      "type": "主仆",
+      "description": "普莉西是斯嘉丽的女仆，但常帮倒忙。",
+      "strength": 3,
+      "events": [
+        "普莉西在梅兰妮生产时表现愚蠢"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "big_sam",
+      "type": "主仆",
+      "description": "大萨姆是塔拉的黑人劳工，忠诚。",
+      "strength": 5,
+      "events": [
+        "大萨姆保护斯嘉丽"
+      ]
+    },
+    {
+      "source": "scarlett_ohara",
+      "target": "jonas_wilkerson",
+      "type": "敌人",
+      "description": "乔纳斯企图霸占塔拉，斯嘉丽恨他。",
+      "strength": 2,
+      "events": [
+        "乔纳斯企图购买塔拉"
+      ]
+    }
+  ],
+  "keyEvents": [
+    {
+      "title": "十二橡树园舞会",
+      "description": "在十二橡树园，斯嘉丽向艾希礼表白被拒，结识白瑞德。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "ashley_wilkes",
+        "rhett_butler",
+        "melanie_hamilton",
+        "brent_tarleton",
+        "stuart_tarleton"
+      ],
+      "chapter": 1
+    },
+    {
+      "title": "斯嘉丽嫁给查尔斯",
+      "description": "为报复艾希礼，斯嘉丽嫁给查尔斯·汉密尔顿。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "charles_hamilton"
+      ],
+      "chapter": 3
+    },
+    {
+      "title": "查尔斯去世",
+      "description": "查尔斯在军营中因肺炎去世，斯嘉丽成为寡妇。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "charles_hamilton"
+      ],
+      "chapter": 5
+    },
+    {
+      "title": "亚特兰大围城",
+      "description": "北方军队围攻亚特兰大，斯嘉丽在梅兰妮生产时冒险接生。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "melanie_hamilton",
+        "prissy",
+        "rhett_butler"
+      ],
+      "chapter": 15
+    },
+    {
+      "title": "逃离亚特兰大",
+      "description": "白瑞德帮助斯嘉丽和梅兰妮逃离亚特兰大返回塔拉。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "rhett_butler",
+        "melanie_hamilton",
+        "wade_hampton_hamilton"
+      ],
+      "chapter": 17
+    },
+    {
+      "title": "塔拉庄园的困境",
+      "description": "斯嘉丽回到塔拉，发现母亲去世，父亲痴呆，庄园破败。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "gerald_ohara",
+        "ellen_ohara",
+        "mammy",
+        "suelen_ohara",
+        "carreen_ohara"
+      ],
+      "chapter": 19
+    },
+    {
+      "title": "斯嘉丽杀死北方逃兵",
+      "description": "一名北方逃兵闯入塔拉，斯嘉丽开枪杀了他。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "melanie_hamilton"
+      ],
+      "chapter": 21
+    },
+    {
+      "title": "斯嘉丽嫁给弗兰克",
+      "description": "为保住塔拉，斯嘉丽嫁给弗兰克·肯尼迪，并经营锯木厂。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "frank_kennedy",
+        "suelen_ohara"
+      ],
+      "chapter": 27
+    },
+    {
+      "title": "弗兰克之死",
+      "description": "弗兰克因参与三K党活动被北方军队杀死。",
+      "relatedCharacters": [
+        "frank_kennedy",
+        "scarlett_ohara"
+      ],
+      "chapter": 35
+    },
+    {
+      "title": "斯嘉丽与白瑞德结婚",
+      "description": "弗兰克死后，白瑞德向斯嘉丽求婚，两人结婚。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "rhett_butler"
+      ],
+      "chapter": 37
+    },
+    {
+      "title": "邦妮出生",
+      "description": "斯嘉丽与白瑞德的女儿邦妮出生。",
+      "relatedCharacters": [
+        "scarlett_ohara",
+        "rhett_butler",
+        "bonnie_blue_butler"
+      ],
+      "chapter": 39
+    },
+    {
+      "title": "梅兰妮去世",
+      "description": "梅兰妮因流产去世，临终托付斯嘉丽照顾艾希礼。",
+      "relatedCharacters": [
+        "melanie_hamilton",
+        "scarlett_ohara",
+        "ashley_wilkes"
+      ],
+      "chapter": 61
+    },
+    {
+      "title": "邦妮坠马身亡",
+      "description": "邦妮在骑马时摔死，白瑞德悲痛欲绝。",
+      "relatedCharacters": [
+        "bonnie_blue_butler",
+        "rhett_butler",
+        "scarlett_ohara"
+      ],
+      "chapter": 63
+    },
+    {
+      "title": "白瑞德离开",
+      "description": "白瑞德在邦妮死后对斯嘉丽彻底失望，离开她。",
+      "relatedCharacters": [
+        "rhett_butler",
+        "scarlett_ohara"
+      ],
+      "chapter": 63
+    }
+  ]
+}
