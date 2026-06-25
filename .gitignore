@@ -5,3 +5,5 @@ dist/
 .DS_Store
 data/cache/*.json
 !data/cache/.gitkeep
+data/.migrate-state.json
+data/.migrated
